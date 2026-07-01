@@ -11,19 +11,18 @@ import {
   ContactTemplate,
   BrandAssetsTemplate,
 } from "./templates";
+import { ProductTemplate } from "./ProductTemplate";
+import { DatacenterTemplate } from "./DatacenterTemplate";
+import { GenerativeAITemplate } from "./GenerativeAITemplate";
+import { HyperEngineTemplate } from "./HyperEngineTemplate";
+import { WhitePapersTemplate } from "./WhitePapersTemplate";
 
 export async function PageView({ page }: { page: PageDef }) {
   const content = await getPageContent(page.id);
   if (!content) notFound();
 
   const nav = await getTranslations("nav");
-  const common = await getTranslations("common");
   const eyebrow = nav(page.section);
-  const defaultCta = {
-    title: common("ctaTitle"),
-    text: common("ctaText"),
-    button: common("ctaButton"),
-  };
 
   switch (page.template) {
     case "ceo":
@@ -39,6 +38,17 @@ export async function PageView({ page }: { page: PageDef }) {
     case "brandAssets":
       return <BrandAssetsTemplate content={content} eyebrow={eyebrow} />;
     case "product":
+      return (
+        <ProductTemplate content={content} eyebrow={eyebrow} image={page.image} />
+      );
+    case "datacenter":
+      return <DatacenterTemplate content={content} eyebrow={eyebrow} />;
+    case "generativeAI":
+      return <GenerativeAITemplate content={content} eyebrow={eyebrow} />;
+    case "hyperEngine":
+      return <HyperEngineTemplate content={content} eyebrow={eyebrow} />;
+    case "whitePapers":
+      return <WhitePapersTemplate content={content} eyebrow={eyebrow} />;
     case "content":
     default:
       return (
@@ -46,7 +56,7 @@ export async function PageView({ page }: { page: PageDef }) {
           content={content}
           eyebrow={eyebrow}
           image={page.image}
-          defaultCta={defaultCta}
+          lightImage={/mjy(1000|2000)/.test(page.image ?? "")}
         />
       );
   }

@@ -36,6 +36,26 @@
 
 html {
   scroll-behavior: smooth;
+  /* Gentle section snapping on the home page (opt-in via .snap-start).
+     `proximity` only snaps when you settle near a section, never fighting
+     the user's scroll. scroll-padding offsets the sticky header. */
+  scroll-snap-type: y proximity;
+  scroll-padding-top: 4.5rem;
+}
+
+/* On touch devices you scroll by hand, so hide the scrollbar (scrolling still
+   works). Desktop keeps its scrollbar. */
+@media (hover: none) and (pointer: coarse) {
+  html {
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* old Edge */
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    display: none; /* WebKit */
+  }
 }
 
 body {

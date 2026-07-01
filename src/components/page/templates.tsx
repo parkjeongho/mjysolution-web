@@ -7,8 +7,7 @@ import { COMPANY } from "@/config/company";
 import { TEAM } from "@/config/team";
 import { PARTNERS } from "@/config/partners";
 import type { PageContent } from "@/lib/content";
-import { PageHero, CtaBand, ArrowRight } from "./parts";
-import { ContactForm } from "./ContactForm";
+import { PageHero, ArrowRight } from "./parts";
 
 /* ------------------------------ CEO Message ------------------------------ */
 export function CeoTemplate({
@@ -195,11 +194,6 @@ export function PartnersTemplate({
           </div>
         </Container>
       </section>
-      <CtaBand
-        title={(content.cta as PageContent["cta"])!.title}
-        text={(content.cta as PageContent["cta"])!.text}
-        button={(content.cta as PageContent["cta"])!.button}
-      />
     </>
   );
 }
@@ -216,22 +210,60 @@ export async function OfficeTemplate({
   const info = content as unknown as {
     title: string;
     lead?: string;
+    building?: string;
     addressLabel: string;
     address: string;
     telLabel: string;
     transitLabel: string;
     transit: string[];
   };
-  const mapQuery = encodeURIComponent(
-    "서울특별시 강남구 언주로 729 마스터스729빌딩",
-  );
+  const mapQuery = encodeURIComponent("서울특별시 강남구 언주로 729");
   return (
     <>
-      <PageHero eyebrow={eyebrow} title={content.title} lead={content.lead} />
+      {/* --------------------------- HERO --------------------------- */}
+      <section className="relative overflow-hidden bg-ink text-white">
+        <div className="absolute inset-0">
+          <Image
+            src="/img/building.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/35 to-transparent" />
+        </div>
+        <Container className="relative py-24 sm:py-32">
+          <div className="max-w-2xl">
+            <span className="eyebrow text-gold-soft">{eyebrow}</span>
+            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              {content.title}
+            </h1>
+            {content.lead && (
+              <p className="mt-6 text-lg leading-relaxed text-white/85 sm:text-xl">
+                {content.lead}
+              </p>
+            )}
+          </div>
+        </Container>
+      </section>
       <section className="bg-white py-16 sm:py-20">
         <Container>
           <div className="grid gap-10 lg:grid-cols-[1fr_1.4fr]">
             <Reveal>
+              {info.building && (
+                <div className="mb-8 h-[360px] overflow-hidden rounded-2xl border border-paper-200 sm:h-[460px]">
+                  <Image
+                    src={info.building}
+                    alt={info.address}
+                    width={540}
+                    height={690}
+                    sizes="(max-width: 1024px) 100vw, 32rem"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+              )}
               <dl className="space-y-6">
                 <div>
                   <dt className="text-xs font-semibold uppercase tracking-wider text-gold-deep">
@@ -298,7 +330,6 @@ export function ContactTemplate({
   const info = content as unknown as {
     title: string;
     lead?: string;
-    formTitle: string;
     directTitle: string;
     emailLabel: string;
     telLabel: string;
@@ -306,22 +337,46 @@ export function ContactTemplate({
     address: string;
     hoursLabel: string;
     hours: string;
+    interestTitle: string;
+    interestLead: string;
+    interests: string[];
+    messageNote: string;
   };
   return (
     <>
-      <PageHero eyebrow={eyebrow} title={content.title} lead={content.lead} />
+      {/* --------------------------- HERO --------------------------- */}
+      <section className="relative overflow-hidden bg-ink text-white">
+        <div className="absolute inset-0">
+          <Image
+            src="/img/contact1.png"
+            alt=""
+            fill
+            priority
+            sizes="100vw"
+            className="object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink/35 to-transparent" />
+        </div>
+        <Container className="relative py-24 sm:py-32">
+          <div className="max-w-2xl">
+            <span className="eyebrow text-gold-soft">{eyebrow}</span>
+            <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+              {content.title}
+            </h1>
+            {content.lead && (
+              <p className="mt-6 text-lg leading-relaxed text-white/85 sm:text-xl">
+                {content.lead}
+              </p>
+            )}
+          </div>
+        </Container>
+      </section>
       <section className="bg-white py-16 sm:py-20">
         <Container>
-          <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr] lg:gap-16">
+          <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
+            {/* Reach us directly — now the primary column */}
             <Reveal>
-              <h2 className="text-xl font-semibold text-ink">
-                {info.formTitle}
-              </h2>
-              <div className="mt-6">
-                <ContactForm />
-              </div>
-            </Reveal>
-            <Reveal className="rounded-2xl bg-paper-100 p-8">
               <h2 className="text-xl font-semibold text-ink">
                 {info.directTitle}
               </h2>
@@ -367,6 +422,30 @@ export function ContactTemplate({
                   <dd className="mt-1.5 text-ink/80">{info.hours}</dd>
                 </div>
               </dl>
+            </Reveal>
+
+            {/* Areas of interest + message guidance */}
+            <Reveal className="rounded-2xl bg-paper-100 p-8">
+              <h2 className="text-xl font-semibold text-ink">
+                {info.interestTitle}
+              </h2>
+              <p className="mt-3 text-[15px] leading-relaxed text-ink/70">
+                {info.interestLead}
+              </p>
+              <ul className="mt-5 space-y-2.5">
+                {info.interests.map((it, i) => (
+                  <li
+                    key={i}
+                    className="flex gap-2.5 text-[15px] text-ink/80"
+                  >
+                    <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold" />
+                    {it}
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-6 border-t border-paper-200 pt-6 text-[15px] leading-relaxed text-ink/70">
+                {info.messageNote}
+              </p>
             </Reveal>
           </div>
         </Container>

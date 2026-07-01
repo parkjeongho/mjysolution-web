@@ -37,12 +37,15 @@ export function Header() {
   }, [mobileOpen]);
 
   return (
+    <>
     <header
       className={clsx(
-        "sticky top-0 z-50 border-b transition-colors duration-300",
-        scrolled || openKey
-          ? "border-paper-200 bg-white/95 backdrop-blur"
-          : "border-transparent bg-white",
+        "sticky top-0 z-50 border-b transition-all duration-300",
+        openKey
+          ? "border-paper-200 bg-white/95 backdrop-blur-md"
+          : scrolled
+            ? "border-paper-200/60 bg-white/70 shadow-sm backdrop-blur-md backdrop-saturate-150"
+            : "border-transparent bg-white",
       )}
       onMouseLeave={() => setOpenKey(null)}
     >
@@ -81,6 +84,47 @@ export function Header() {
               >
                 {t(menu.labelKey)}
               </button>
+
+              {/* Dropdown anchored directly under this menu */}
+              <div
+                className={clsx(
+                  "absolute left-1/2 top-full z-50 -translate-x-1/2 pt-3",
+                  openKey === menu.key ? "block" : "hidden",
+                )}
+              >
+                <div className="flex gap-9 rounded-2xl border border-paper-200 bg-white px-7 py-6 shadow-card">
+                  {menu.groups.map((group) => (
+                    <div key={group.titleKey} className="min-w-[9rem]">
+                      {group.href ? (
+                        <Link
+                          href={group.href}
+                          className="whitespace-nowrap text-sm font-semibold text-ink hover:text-gold-deep"
+                        >
+                          {t(group.titleKey)}
+                        </Link>
+                      ) : (
+                        <p className="whitespace-nowrap text-xs font-semibold uppercase tracking-wider text-gold-deep">
+                          {t(group.titleKey)}
+                        </p>
+                      )}
+                      {group.links && (
+                        <ul className="mt-3 space-y-2">
+                          {group.links.map((link) => (
+                            <li key={link.href}>
+                              <Link
+                                href={link.href}
+                                className="whitespace-nowrap text-[15px] text-ink/70 transition-colors hover:text-ink"
+                              >
+                                {t(link.labelKey)}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
+                </div>
+              </div>
             </div>
           ))}
         </nav>
@@ -110,70 +154,26 @@ export function Header() {
         </div>
       </div>
 
-      {/* Desktop mega panel */}
-      <div
-        className={clsx(
-          "absolute inset-x-0 top-full hidden border-t border-paper-200 bg-white shadow-card lg:block",
-          openKey ? "opacity-100" : "pointer-events-none opacity-0",
-          "transition-opacity duration-200",
-        )}
-      >
-        {NAV.filter((m) => m.key === openKey).map((menu) => (
-          <div
-            key={menu.key}
-            className="mx-auto grid w-full max-w-7xl grid-cols-4 gap-8 px-8 py-10"
-          >
-            {menu.groups.map((group) => (
-              <div key={group.titleKey}>
-                {group.href ? (
-                  <Link
-                    href={group.href}
-                    className="text-sm font-semibold text-ink hover:text-gold-deep"
-                  >
-                    {t(group.titleKey)}
-                  </Link>
-                ) : (
-                  <p className="text-xs font-semibold uppercase tracking-wider text-gold-deep">
-                    {t(group.titleKey)}
-                  </p>
-                )}
-                {group.links && (
-                  <ul className="mt-4 space-y-2.5">
-                    {group.links.map((link) => (
-                      <li key={link.href}>
-                        <Link
-                          href={link.href}
-                          className="text-[15px] text-ink/70 transition-colors hover:text-ink"
-                        >
-                          {t(link.labelKey)}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                )}
-              </div>
-            ))}
-          </div>
-        ))}
-      </div>
-
-      {/* Mobile drawer */}
-      {mobileOpen && (
-        <div className="fixed inset-0 top-16 z-40 overflow-y-auto bg-white lg:hidden">
-          <nav className="px-5 py-4">
-            {NAV.map((menu) => (
-              <MobileGroup key={menu.key} menu={menu} t={t} />
-            ))}
-            <Link
-              href="/company/contact"
-              className="mt-4 block rounded-full bg-ink px-5 py-3 text-center text-sm font-semibold text-white"
-            >
-              {t("contactCta")}
-            </Link>
-          </nav>
-        </div>
-      )}
     </header>
+    {/* Mobile drawer — rendered OUTSIDE <header> so the header's
+        backdrop-filter (added on scroll) doesn't become this fixed
+        element's containing block and collapse it. */}
+    {mobileOpen && (
+      <div className="fixed inset-0 top-16 z-50 overflow-y-auto bg-white lg:hidden">
+        <nav className="px-5 py-4">
+          {NAV.map((menu) => (
+            <MobileGroup key={menu.key} menu={menu} t={t} />
+          ))}
+          <Link
+            href="/company/contact"
+            className="mt-4 block rounded-full bg-ink px-5 py-3 text-center text-sm font-semibold text-white"
+          >
+            {t("contactCta")}
+          </Link>
+        </nav>
+      </div>
+    )}
+    </>
   );
 }
 

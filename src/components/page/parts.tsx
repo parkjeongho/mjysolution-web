@@ -10,11 +10,14 @@ export function PageHero({
   title,
   lead,
   image,
+  lightImage = false,
 }: {
   eyebrow: string;
   title: string;
   lead?: string;
   image?: string;
+  /** true for product photos with light backgrounds → framed as a lit card */
+  lightImage?: boolean;
 }) {
   return (
     <section className="relative overflow-hidden bg-ink text-white">
@@ -34,20 +37,36 @@ export function PageHero({
               </p>
             )}
           </div>
-          {image && (
-            <Reveal className="relative">
-              <div className="relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-white/10">
-                <Image
-                  src={image}
-                  alt={title}
-                  fill
-                  sizes="(max-width: 1024px) 100vw, 42rem"
-                  className="object-cover"
-                  priority
-                />
-              </div>
-            </Reveal>
-          )}
+          {image &&
+            (lightImage ? (
+              // Transparent product chip floating on the dark hero
+              <Reveal className="relative">
+                <div className="pointer-events-none absolute inset-0 -z-10 mx-auto my-auto h-[70%] w-[80%] rounded-full bg-[radial-gradient(circle,rgba(201,162,75,0.30),transparent_65%)] blur-2xl" />
+                <div className="relative mx-auto aspect-[4/3] w-full max-w-md lg:max-w-xl">
+                  <Image
+                    src={image}
+                    alt={title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 36rem"
+                    className="object-contain drop-shadow-[0_30px_45px_rgba(0,0,0,0.6)]"
+                    priority
+                  />
+                </div>
+              </Reveal>
+            ) : (
+              <Reveal className="relative">
+                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl ring-1 ring-white/10">
+                  <Image
+                    src={image}
+                    alt={title}
+                    fill
+                    sizes="(max-width: 1024px) 100vw, 42rem"
+                    className="object-cover"
+                    priority
+                  />
+                </div>
+              </Reveal>
+            ))}
         </div>
       </Container>
     </section>
@@ -59,18 +78,18 @@ export function ContentSections({ blocks }: { blocks: ContentBlock[] }) {
   return (
     <section className="bg-white py-16 sm:py-20">
       <Container>
-        <div className="mx-auto max-w-5xl space-y-14">
+        <div className="mx-auto max-w-3xl space-y-14">
           {blocks.map((block, i) => (
             <Reveal
               key={i}
-              className="grid gap-6 border-t border-paper-200 pt-10 md:grid-cols-[minmax(0,14rem)_minmax(0,1fr)] md:gap-12"
+              className="border-t border-paper-200 pt-10"
             >
               {block.heading && (
-                <h2 className="text-xl font-semibold tracking-tight text-ink">
+                <h2 className="text-2xl font-bold tracking-tight text-ink sm:text-3xl">
                   {block.heading}
                 </h2>
               )}
-              <div className={block.heading ? "" : "md:col-span-2"}>
+              <div className={block.heading ? "mt-5" : ""}>
                 {block.body?.map((p, j) => (
                   <p
                     key={j}
@@ -204,22 +223,53 @@ export function GenericContent({
   content,
   eyebrow,
   image,
-  defaultCta,
+  lightImage = false,
 }: {
   content: PageContent;
   eyebrow: string;
   image?: string;
-  defaultCta: { title: string; text: string; button: string };
+  lightImage?: boolean;
 }) {
-  const cta = content.cta ?? defaultCta;
+  const banner = (content as { banner?: string }).banner;
   return (
     <>
-      <PageHero
-        eyebrow={eyebrow}
-        title={content.title}
-        lead={content.lead}
-        image={image}
-      />
+      {banner ? (
+        <section className="relative overflow-hidden bg-ink text-white">
+          <div className="absolute inset-0">
+            <Image
+              src={banner}
+              alt=""
+              fill
+              priority
+              sizes="100vw"
+              className="object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-ink/85 via-ink/45 to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-ink/35 to-transparent" />
+          </div>
+          <Container className="relative py-24 sm:py-32">
+            <div className="max-w-2xl">
+              <span className="eyebrow text-gold-soft">{eyebrow}</span>
+              <h1 className="mt-5 text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
+                {content.title}
+              </h1>
+              {content.lead && (
+                <p className="mt-6 text-lg leading-relaxed text-white/85 sm:text-xl">
+                  {content.lead}
+                </p>
+              )}
+            </div>
+          </Container>
+        </section>
+      ) : (
+        <PageHero
+          eyebrow={eyebrow}
+          title={content.title}
+          lead={content.lead}
+          image={image}
+          lightImage={lightImage}
+        />
+      )}
       {content.stats && content.stats.length > 0 && (
         <StatBand stats={content.stats} />
       )}
@@ -229,7 +279,6 @@ export function GenericContent({
       {content.specs && content.specs.length > 0 && (
         <SpecTable title="Specifications" specs={content.specs} />
       )}
-      <CtaBand title={cta.title} text={cta.text} button={cta.button} />
     </>
   );
 }

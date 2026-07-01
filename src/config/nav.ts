@@ -95,8 +95,6 @@ export const NAV: NavMenu[] = [
           { labelKey: "about", href: "/company/about" },
           { labelKey: "ceoMessage", href: "/company/ceo-message" },
           { labelKey: "executiveProfile", href: "/company/executive-profile" },
-          { labelKey: "awards", href: "/company/awards" },
-          { labelKey: "careers", href: "/company/careers" },
         ],
       },
       {
@@ -107,20 +105,8 @@ export const NAV: NavMenu[] = [
         ],
       },
       {
-        titleKey: "brand",
-        links: [
-          { labelKey: "brandStory", href: "/company/brand-story" },
-          { labelKey: "brandAssets", href: "/company/brand-assets" },
-        ],
-      },
-      {
         titleKey: "partners",
-        href: "/company/partners",
-        links: [
-          { labelKey: "naver", href: "/company/partners#naver" },
-          { labelKey: "kt", href: "/company/partners#kt" },
-          { labelKey: "skt", href: "/company/partners#skt" },
-        ],
+        links: [{ labelKey: "keyPartners", href: "/company/partners" }],
       },
     ],
   },

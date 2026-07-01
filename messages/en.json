@@ -36,12 +36,8 @@
     "brandAssets": "Brand Assets",
     "naver": "NAVER",
     "kt": "KT",
-    "skt": "SK telecom"
-  },
-  "common": {
-    "ctaTitle": "Let's build what's next in silicon.",
-    "ctaText": "Talk to our engineering team about design collaboration, evaluation, and integration.",
-    "ctaButton": "Contact us"
+    "skt": "SK telecom",
+    "keyPartners": "Key Partners"
   },
   "notFound": {
     "title": "Page not found",
@@ -49,7 +45,6 @@
     "home": "Back to home"
   },
   "footer": {
-    "tagline": "A fabless semiconductor design partner for AI, high-performance computing, and datacenter infrastructure.",
     "company": "Company",
     "address": "Address",
     "addressValue": "11F, Masters 729 Building, 729 Eonju-ro, Gangnam-gu, Seoul 06050, Republic of Korea",
@@ -78,384 +73,700 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Fabless Semiconductor Design",
-      "title": "Silicon that carries your innovation",
-      "subtitle": "MJYSOLUTION designs AI accelerators, high-performance computing, and datacenter silicon — engineered with the reliability that global enterprises build on.",
-      "ctaPrimary": "Explore products",
-      "ctaSecondary": "Talk to our team"
+      "eyebrow": "Generative AI Accelerator",
+      "tagline": "Leading the future of AI",
+      "learnMore": "Learn more",
+      "slides": [
+        {
+          "name": "MJY1000",
+          "desc": "Balanced training and inference across cloud and edge — engineered for demanding generative AI workloads.",
+          "href": "/products/mjy1000",
+          "img": "/img/mjy1000-tr.png"
+        },
+        {
+          "name": "MJY2000",
+          "desc": "Greater throughput and efficiency for large-model inference at production scale.",
+          "href": "/products/mjy2000",
+          "img": "/img/mjy2000-tr.png"
+        }
+      ]
     },
     "partners": {
-      "eyebrow": "Working with Korea's leading technology enterprises"
+      "eyebrow": "Partners",
+      "title": "Working with Korea's leading technology enterprises",
+      "subtitle": "Collaborating across cloud, network, and datacenter to bring AI semiconductor innovation to real-world scale."
     },
     "intro": {
-      "eyebrow": "Who we are",
-      "title": "A semiconductor design partner, not just a supplier",
-      "body": "MJYSOLUTION is a fabless semiconductor design company delivering innovative solutions for AI, high-performance computing, data centers, and advanced applications. We work shoulder to shoulder with our customers — from architecture to integration — so every design ships with confidence."
+      "eyebrow": "Global AI Semiconductor Leader",
+      "title": "Welcome to MJY Solution",
+      "body": "As a global leader in AI semiconductor innovation, MJY Solution delivers the core technology that accelerates and transforms the digital world. From data centers and intelligent devices to advanced AI computing and edge systems, MJY Solution provides the high-performance infrastructure that powers a smarter, faster, and more connected future."
     },
     "products": {
-      "eyebrow": "Products",
-      "title": "AI accelerators built for real workloads",
-      "all": "View all products",
+      "eyebrow": "Tech & Products",
+      "title": "Innovation starts here.",
+      "desc": "Explore MJY Solution's broad portfolio of products and technology.",
+      "tabProducts": "PRODUCTS",
+      "tabTechnology": "TECHNOLOGY",
       "learn": "Learn more",
+      "technologyBody": "Discover MJY Solution's advanced technologies driving innovation from cloud training to edge inference, enabling seamless connectivity and scalable AI solutions.",
       "items": [
         {
           "name": "MJY1000",
           "tag": "Generative AI Accelerator",
-          "desc": "Balanced training and inference performance across cloud and edge, engineered for demanding generative AI workloads.",
           "href": "/products/mjy1000",
-          "img": "/img/mjy1000.jpg"
+          "img": "/img/mjy1000-tr.png"
         },
         {
           "name": "MJY2000",
           "tag": "Next-Generation Accelerator",
-          "desc": "Higher throughput and efficiency for large-model inference and scaled deployment in production environments.",
           "href": "/products/mjy2000",
-          "img": "/img/mjy2000.jpg"
-        }
-      ]
-    },
-    "tech": {
-      "eyebrow": "Technology",
-      "title": "Engineering depth across the stack",
-      "subtitle": "From generative AI to automotive graphics and smart imaging, our IP is proven where performance and reliability matter most.",
-      "items": [
-        {
-          "title": "Generative AI",
-          "desc": "Accelerated training and inference architectures for modern foundation models."
-        },
-        {
-          "title": "Automotive HyperEngine",
-          "desc": "Graphics and compute IP engineered for the safety and longevity of automotive systems."
-        },
-        {
-          "title": "Smart Media",
-          "desc": "Imagia imaging pipelines for cameras, multi-camera systems, and streaming video."
-        },
-        {
-          "title": "CorePilot",
-          "desc": "An integrated platform that shortens the path from silicon to deployed product."
+          "img": "/img/mjy2000-tr.png"
         }
       ]
     },
     "datacenter": {
       "eyebrow": "Datacenter",
-      "title": "The future accelerates at Gijang Datacenter",
-      "body": "High-density computing, resilient infrastructure, and AI-ready scalability — a foundation built for the next generation of enterprise workloads.",
+      "title": "The future accelerates\nat Gijang Datacenter",
+      "body": "Experience high density computing,~resilient infrastructure,\nand future ready AI scalability.",
       "cta": "Explore the datacenter"
     },
-    "values": {
-      "eyebrow": "Our values",
-      "title": "Innovation. Trust. Challenge.",
-      "items": [
+    "company": {
+      "eyebrow": "Company",
+      "title": "Engineering Tomorrow",
+      "desc": "More ways to connect with MJYSOLUTION.",
+      "more": "more",
+      "cards": [
         {
-          "title": "Innovation",
-          "desc": "We advance the state of the art in semiconductor design to unlock what customers imagine."
+          "title": "About Us",
+          "body": "MJYSOLUTION drives semiconductor innovation with cutting-edge technology.",
+          "href": "/company/about"
         },
         {
-          "title": "Trust",
-          "desc": "Reliability and integrity in every partnership — the foundation of a semiconductor business."
-        },
-        {
-          "title": "Challenge",
-          "desc": "We take on hard problems in AI and high-performance computing, and see them through."
+          "title": "Contact",
+          "body": "Reach out to us for partnerships, support, or general inquiries.",
+          "href": "/company/contact"
         }
       ]
-    },
-    "cta": {
-      "title": "Let's build what's next in silicon.",
-      "text": "Talk to our engineering team about design collaboration, evaluation, and integration.",
-      "button": "Contact us"
     }
   },
   "pages": {
     "mjy1000": {
-      "title": "MJY1000 — Generative AI Accelerator",
-      "lead": "Balanced performance for training and inference across cloud and edge, engineered for the demands of modern generative AI.",
-      "blocks": [
+      "title": "MJY1000",
+      "tagline": "Based on Samsung SF4 · Next-generation AI accelerator",
+      "lead": "A high-performance AI computing solution supporting both LLM training and inference.",
+      "docs": "View Technical Documents",
+      "introTitle": "MJY1000: The Core of Next-Gen AI Computing",
+      "introBody": "MJY1000 goes beyond being a simple chip to set a new standard in generative AI and accelerated computing. With outstanding performance, efficiency, and scalability, it meets the demands of modern AI workloads and accelerates enterprise AI innovation as a key infrastructure connecting cloud training and edge inference.",
+      "featuresTitle": "Explore the Inner Workings of Innovation",
+      "features": [
         {
-          "heading": "Overview",
-          "body": [
-            "MJY1000 is a generative AI accelerator designed to bring foundation-model performance within reach of enterprise deployments. It balances throughput, efficiency, and programmability so teams can move from prototype to production without re-architecting their stack.",
-            "Built by a fabless design team with deep System-LSI heritage, MJY1000 is engineered for the reliability and longevity that data-driven organizations depend on."
-          ]
+          "title": "High-Performance Computing",
+          "img": "/img/service_01.png",
+          "body": "MJY1000 is designed to support a wide range of precision computing required by modern AI models. It delivers powerful performance with 260 TFLOPS for FP16/BF16 and 520 TFLOPS for FP8/INT8, and even supports ultra-low precision like FP4. Optimized for matrix and tensor operations in large-scale models such as LLMs, it shortens training time significantly."
         },
         {
-          "heading": "Where it fits",
-          "bullets": [
-            "Generative AI training and fine-tuning in the data center",
-            "Low-latency inference at the edge and in on-premise systems",
-            "Enterprise AI platforms that require predictable, sustained performance"
-          ]
+          "title": "Memory & Interface",
+          "img": "/img/service_05.png",
+          "body": "Equipped with HBM3E-ready memory interfaces, MJY1000 ensures stable data transmission in high-bandwidth environments. PCIe Gen5 support enhances scalability and compatibility in server and data center environments. Its efficient NoC architecture optimizes data flow between compute units and memory, minimizing latency. High-speed link technology maintains scalability even in multi-chip systems."
+        },
+        {
+          "title": "Energy Efficiency & Power Design",
+          "img": "/img/service_07.png",
+          "body": "Designed with a maximum load TDP of approximately 500W, MJY1000 achieves excellent operational cost efficiency with 0.5T/W for FP16/BF16 and 1T/W for FP8/INT8. Built on advanced low-power processes and thermal control architecture, it maintains stable performance under prolonged high-load conditions."
+        },
+        {
+          "title": "Scalability & System Integration",
+          "img": "/img/service_02.png",
+          "body": "MJY1000 is designed not only for single-chip performance but also for large-scale training systems through multi-chip configurations. Its high-speed link-based scalability makes it adaptable to next-generation training clusters and LLM pipelines. Backed by Samsung’s HBM supply chain and advanced packaging technology, it ensures stability in mass production and system integration."
         }
-      ],
-      "specs": [
-        { "label": "Category", "value": "Generative AI accelerator" },
-        { "label": "Target workloads", "value": "Training, fine-tuning, and inference" },
-        { "label": "Precision support", "value": "Mixed-precision for modern AI models" },
-        { "label": "Deployment", "value": "Cloud, on-premise, and edge" },
-        { "label": "Availability", "value": "Contact us for evaluation and integration" }
       ]
     },
     "mjy2000": {
-      "title": "MJY2000 — Next-Generation Accelerator",
-      "lead": "Higher throughput and efficiency for large-model inference and scaled production deployment.",
-      "blocks": [
+      "title": "MJY2000",
+      "tagline": "Based on Samsung SF4 · Flagship next-generation AI accelerator",
+      "lead": "A flagship AI computing platform built for large-scale training and high-throughput inference at datacenter scale.",
+      "docs": "View Technical Documents",
+      "introTitle": "MJY2000: Scaling AI Beyond Limits",
+      "introBody": "MJY2000 builds on the proven MJY1000 architecture to push generative AI and accelerated computing to datacenter scale. With higher sustained throughput, greater memory capacity, and expanded multi-chip scalability, it is engineered for the largest training clusters and the most demanding inference services, carrying enterprise AI from pilot to full production.",
+      "featuresTitle": "Explore the Inner Workings of Innovation",
+      "features": [
         {
-          "heading": "Overview",
-          "body": [
-            "MJY2000 extends the MJY family with greater throughput and improved efficiency for large-model inference. It is designed for organizations scaling generative AI from pilot to fleet, where consistency and operational cost matter as much as peak performance.",
-            "The architecture prioritizes sustained performance under real production load, with a software path that carries workloads forward from the MJY1000."
-          ]
+          "title": "High-Performance Computing",
+          "img": "/img/service_01.png",
+          "body": "MJY2000 delivers a major generational leap in compute for frontier-scale AI models. Targeting approximately 520 TFLOPS for FP16/BF16 and 1,040 TFLOPS for FP8/INT8 with support for ultra-low precision such as FP4, it accelerates massive matrix and tensor operations and dramatically shortens training time for the largest LLMs."
         },
         {
-          "heading": "Where it fits",
-          "bullets": [
-            "Large-model inference at production scale",
-            "Multi-tenant AI services requiring predictable throughput",
-            "Deployments where efficiency and reliability drive total cost of ownership"
-          ]
+          "title": "Memory & Interface",
+          "img": "/img/service_05.png",
+          "body": "Equipped with high-capacity HBM3E memory and wider bandwidth, MJY2000 keeps large-context models fed at scale. PCIe Gen5 connectivity and an enhanced NoC fabric minimize latency between compute and memory, while high-speed links scale seamlessly across large multi-chip systems."
+        },
+        {
+          "title": "Energy Efficiency & Power Design",
+          "img": "/img/service_07.png",
+          "body": "Engineered for sustained datacenter operation, MJY2000 improves performance-per-watt over the previous generation through advanced low-power processes and refined thermal control, holding stable performance under continuous high-load inference and training."
+        },
+        {
+          "title": "Scalability & System Integration",
+          "img": "/img/service_02.png",
+          "body": "Designed for rack- and cluster-scale deployment, MJY2000 extends high-speed link scalability to larger topologies for next-generation training clusters and large-scale inference pipelines. Backed by Samsung’s HBM supply chain and advanced packaging, it ensures stability in mass production and system integration."
         }
-      ],
-      "specs": [
-        { "label": "Category", "value": "Next-generation AI accelerator" },
-        { "label": "Target workloads", "value": "Large-model inference and scaled deployment" },
-        { "label": "Focus", "value": "Throughput, efficiency, and consistency" },
-        { "label": "Deployment", "value": "Cloud and on-premise datacenter" },
-        { "label": "Availability", "value": "Contact us for evaluation and integration" }
       ]
     },
     "datacenterGijang": {
-      "title": "Gijang Datacenter",
-      "lead": "High-density computing, resilient infrastructure, and AI-ready scalability for the next generation of enterprise workloads.",
-      "blocks": [
+      "title": "Gijang Data Center",
+      "lead": "Delivering a Data Center with the Highest Level of Stability",
+      "intro": [
+        "MJY Solution is a global developer, owner, and operator of hyperscale data centers.",
+        "We deliver complex data center solutions tailored to the needs of the world’s largest technology companies."
+      ],
+      "missionLabel": "Our mission is",
+      "mission": "The Responsible Delivery of Global Capacity",
+      "introMore": [
+        "We have secured up to 200MW of buildable capacity.",
+        "Our standardized designs are the result of years of continuous improvement and customer feedback.",
+        "Whether 10MW or 100MW, we can respond quickly to customer requirements.",
+        "Our accumulated expertise through diverse project experience is a unique asset of MJY Solution."
+      ],
+      "busanTitle": "Busan Gijang Data Center",
+      "busanQuote": "Introducing a new platform where the world connects faster and more reliably than ever before.",
+      "busanCards": [
         {
-          "heading": "A foundation for AI",
-          "body": [
-            "The Gijang Datacenter is engineered as an AI factory — infrastructure designed from the ground up to train, serve, and scale demanding AI workloads. High-density racks, resilient power and cooling, and a network fabric built for accelerated computing come together in one facility."
-          ]
+          "icon": "/img/dc/icon1.png",
+          "title": "Land Parceling Completed",
+          "body": "Only the final building permit process remains for data center construction. The IT industry code for data centers (63XXX) has already been incorporated into the tenancy agreement."
         },
         {
-          "heading": "Built to scale",
-          "bullets": [
-            "High-density compute optimized for AI acceleration",
-            "Resilient, redundant power and cooling design",
-            "A network fabric ready for large-scale training and inference"
-          ]
+          "icon": "/img/dc/icon2.png",
+          "title": "Power Usage Agreement Signed (Nov 26, 2024)",
+          "body": "First single-site confirmation in Korea for a 200MWh power supply."
+        },
+        {
+          "icon": "/img/dc/icon3.png",
+          "title": "The Only Immediately Buildable Data Center Site in Busan with Low Civil Complaint Risk",
+          "body": "Currently, MJY Solution’s site is the only large-scale parcel in Busan with completed power allocation and land parceling, ready for immediate development."
+        },
+        {
+          "icon": "/img/dc/icon4.png",
+          "title": "Phased Cluster Development",
+          "body": "The total site area of 20,238 pyeong will be developed in three zones. Two buildings will each support 60MW, and one building will support 80MW."
+        }
+      ],
+      "gatewayTitle": "The Gateway to Korea’s Digital Economy",
+      "gatewayCards": [
+        {
+          "icon": "/img/dc/icon5.png",
+          "title": "Strategic Location",
+          "body": "Busan is Korea’s primary international data traffic hub, with over 95% of the country’s subsea cables connected through the region."
+        },
+        {
+          "icon": "/img/dc/icon6.png",
+          "title": "Global Connectivity",
+          "body": "Most of Korea’s subsea fiber optic cables land in Busan, ensuring ultra-low latency for international data routes."
+        },
+        {
+          "icon": "/img/dc/icon7.png",
+          "title": "Enhanced Network Infrastructure",
+          "body": "SK Broadband’s new 800Gbps dedicated backbone network reduces latency to Seoul and opens new growth opportunities."
+        }
+      ],
+      "locationTitle": "Location",
+      "locationImg": "/img/dc/gijang-pic.png",
+      "locationAddress": "Data Center Construction Site – 875, Banryong-ri, Jangan-eup, Gijang-gun, Busan, Republic of Korea",
+      "powerTitle": "Robust Power Infrastructure",
+      "powerItems": [
+        {
+          "title": "Dual 154kV Power Lines",
+          "body": "Highly reliable dual-redundant power supply (primary and backup lines)"
+        },
+        {
+          "title": "200MWh Capacity",
+          "body": "Secured power capacity to meet hyperscaler demand"
+        },
+        {
+          "title": "On-site Substation",
+          "body": "Efficient power distribution optimized for high-density IT loads"
+        },
+        {
+          "title": "High-Reliability Carbon-Neutral Power Sources",
+          "body": ""
+        }
+      ],
+      "diagramImg": "/img/dc/diagram.png",
+      "diagramCaption": "Substation Transmission Line Diagram",
+      "fiberWaterTitle": "Fiber Connectivity & Water Supply Availability",
+      "fiberTitle": "Fiber Optic Connectivity",
+      "fiberItems": [
+        "A BA 288-core single-mode OS2 fiber cable is currently connected to and serviced at the site through Korea Telecom (KT).",
+        "Redundant paths and additional circuits can be provisioned through Korea Telecom or other service providers with an approximate 3-month lead time."
+      ],
+      "waterTitle": "Water Supply",
+      "waterItems": [
+        "The industrial complex utilizes municipal water only (no industrial water supply).",
+        "The project site is allocated an 80mm supply line, supporting up to 1,920 tons per day.",
+        "Capacity expansion is available through pipeline upgrades with additional cost.",
+        "Water pressure adjustments are also available at additional cost."
+      ],
+      "costTitle": "Cost Efficiency & Market Advantage",
+      "costItems": [
+        {
+          "title": "Land Cost Advantage",
+          "body": "Land prices for data centers in Busan are approximately three times lower than those in the Seoul metropolitan area, enabling significant CAPEX reduction."
+        },
+        {
+          "title": "First-Mover Advantage",
+          "body": "A strategically positioned site to secure demand before Busan becomes saturated as a hyperscaler hub."
+        },
+        {
+          "title": "Optimized Operating Costs",
+          "body": "Ability to maintain low operating expenses through cost-efficient power and cooling options."
         }
       ]
     },
     "generativeAI": {
       "title": "Generative AI",
-      "lead": "Accelerated architectures for training and inference of modern foundation models.",
-      "blocks": [
+      "lead": "Leading the Generative AI Technology Revolution",
+      "tagline": "Generative AI is driving the next wave of innovation in semiconductors.",
+      "sections": [
         {
-          "heading": "Our approach",
+          "heading": "Leading Edge AI Solutions",
+          "img": "/img/tech_pic1.webp",
+          "imageSide": "right",
           "body": [
-            "Generative AI reshapes what software can do — and it places extraordinary demands on the silicon beneath it. Our generative AI technology is built to accelerate both training and inference, balancing raw performance with the efficiency and programmability that production teams need.",
-            "We co-design hardware and software so models run predictably at scale, from the data center to the edge."
+            "As the industry leader in developing high performance and power-efficient system-on-chip products, MjySolution is already bringing the benefits of our powerful, in-house designed AI processors into our diverse product ecosystem.",
+            "We now ship over 2 million chips in connected devices every year, many of which contain our AI processors, making us one of the world’s leading edge AI suppliers. With our broad market reach, you’ll find our AI technologies in devices at home, in education, in businesses, in mobile, and in vehicles."
           ]
         },
         {
-          "heading": "Capabilities",
+          "heading": "MjySolution Hybrid AI — Edge and Cloud",
+          "img": "/img/tech_pic2.webp",
+          "imageSide": "left",
+          "body": [
+            "MjySolution is uniquely positioned to drive and support the adoption of Generative AI applications and technologies, whether deployed on the cloud, at the edge in devices, or as a hybrid approach that takes advantage of both the cloud and the edge together."
+          ]
+        },
+        {
+          "heading": "The Comprehensive MjySolution AI Ecosystem",
+          "img": "/img/tech_pic3.webp",
+          "imageSide": "right",
+          "body": [
+            "The MjySolution AI ecosystem includes hardware, development tools, and a software development kit (SDK).",
+            "Software developers have access to comprehensive tools and algorithms, while MjySolution NeuroPilot allows a write-once-deploy-everywhere strategy that simplifies app development across MjySolution’s entire product range."
+          ]
+        },
+        {
+          "heading": "MjySolution AI Processing Unit",
+          "img": "",
+          "imageSide": "",
+          "body": [
+            "The MjySolution NPU, or processor dedicated for AI tasks, is as important as the CPU and GPU within our system-on-chips.",
+            "The MjySolution NPU provides a very efficient architecture to implement AI acceleration in edge devices, such as smartphones, tablets, AI+IoT, smart TVs, networking SoCs, and more."
+          ]
+        }
+      ],
+      "npuTitle": "MjySolution NPU Technologies",
+      "npu": [
+        {
+          "heading": "Next Generation AI Architecture",
+          "body": [
+            "In 2023, MjySolution launched its 7th generation NPU, which is specifically designed to accelerate generative AI based on transformer models. Its highly flexible design can scale performance with computation units, power use, memory bandwidth, and memory capacity depending on the application requirements, whether it’s in a smartphone SoC or part of a data center-grade superchip."
+          ],
           "bullets": [
-            "Accelerated training and fine-tuning for foundation models",
-            "Efficient, low-latency inference across deployment targets",
-            "A software path that carries workloads across the MJY product family"
+            "Hardware-based multicore scheduler.",
+            "A dedicated DMA engine that performs deep layer fusion and data compression to reduce the demand on DRAM bandwidth.",
+            "Power intelligence and shared memory awareness.",
+            "MjySolution designed Network on Chip (NoC) for low latency intercore communication."
+          ]
+        },
+        {
+          "heading": "MjySolution Deep Learning Accelerator (MDLA)",
+          "body": [
+            "High performance, programmable and versatile, with an energy-efficient MAC architecture that can perform data reuse in a wide-range of NN applications."
+          ],
+          "bullets": [
+            "Designed to handle different types of networks, including: (a) Convolutional Neural Networks (b) Recurrent Neural Networks (c) Long Short-Term Memory models and (d) mobile Bidirectional Encoder Representations from Transformers (BERT)",
+            "Supports INT4/INT8/INT16, FP16, BF16 and mixed precision to further reduce power consumption.",
+            "Inter subsystem direction communication with the ISP and DPU (display) minimizes latency and power consumption."
+          ]
+        },
+        {
+          "heading": "MjySolution Vision Processing Unit (MVPU)",
+          "body": [],
+          "bullets": [
+            "General purpose DSP optimized for computer vision (CV) and neural network (NN) applications.",
+            "Best balance of power and performance for visual processing applications such as photography, videography, and video stream playback."
           ]
         }
       ]
     },
     "hyperEngine6": {
-      "title": "Automotive HyperEngine 6.0",
-      "lead": "The latest generation of graphics and compute IP engineered for automotive-grade safety and longevity.",
-      "blocks": [
+      "title": "HyperEngine 6.0",
+      "lead": "Whole smartphone gaming enhancements",
+      "banner": "/img/tech_banner3.webp",
+      "introHeading": "MjySolution HyperEngine",
+      "introBody": [
+        "MjySolution HyperEngine boosts every aspect of smartphone gaming because every millisecond matters. Now in its 6th generation, gamers benefit from industry-leading ray tracing advancements and unmatched GPU Fusion Rendering* capabilities that greatly accelerates exciting new visual experiences.",
+        "MjySolution’s performance adaptive technologies work to sustain high framerates, low latency and responsive actions while also maximizing power efficiency, helping the smartphone to run cooler and extending the playtime on battery for longer."
+      ],
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "HyperEngine 6.0 is the newest generation of our automotive graphics and compute IP, advancing rendering performance and compute efficiency for next-generation cockpit, cluster, and ADAS visualization.",
-            "Every HyperEngine generation is engineered for the reliability, thermal envelope, and long lifecycle that automotive programs require."
+          "heading": "Ray Tracing",
+          "items": [
+            "Arm Immortalis-G715 GPU with hardware ray tracing. The Dimensity 9200 is the first flagship chip to use the new GPU.",
+            "Ray tracing*: Dedicated ray tracing hardware and an ultra-efficient Vulkan API provides significantly faster and more effective ray tracing effects.",
+            "Ray tracing ready SDK* for developers: MjySolution provides an SDK for developers to address the Arm Immortalis GPU dedicated ray tracing function with a Vulkan API."
           ]
         },
         {
-          "heading": "Highlights",
-          "bullets": [
-            "Advanced graphics performance for digital cockpit and cluster",
-            "Compute efficiency tuned for automotive power and thermal budgets",
-            "Designed for functional-safety-oriented development"
+          "heading": "Picture Quality Engine",
+          "items": [
+            "Motion Blur Reduction: Intelligent pixel level boost that adapts to frame rate and brightness for the best in-game movement and everyday app scrolling experience."
+          ]
+        },
+        {
+          "heading": "Resource Management Engine",
+          "items": [
+            "MjySolution Adaptive Game Technology: Up to 18% better power efficiency in high frame-rate gaming.",
+            "Frame Rate Smoother 2.0: 2nd generation FRS combines an upgraded intelligent sensor analysis and performance prediction engine. Performance Mode prioritizes greater performance & FPS; Stable Frame-rate Mode prioritizes a reliable framerate with minimal jitter.",
+            "VRS/AI-VRS*: In addition to the VRS-capable Immortalis GPU, MjySolution provides developers with a Vulkan API + GLES Support, giving the option of AI-based VRS optimizations."
+          ]
+        },
+        {
+          "heading": "Rapid Response Engine",
+          "items": [
+            "Lowest latency Bluetooth LE Audio technology: The combination of MjySolution Dimensity 9200 and Bluetooth earbuds powered by MjySolution Airoha achieves a best-in-class audio latency down to 53ms."
+          ]
+        },
+        {
+          "heading": "Networking Engine",
+          "items": [
+            "Modem Express 2.0: An additional hardware-based priority queue that enables streaming + game network data priority over other apps and services.",
+            "Wi-Fi/BT Hybrid 5.0: A hardware-based hybrid coexistence design that provides further range, or greater performance at same range, and best-in-class low latency BLE Audio + Bluetooth gamepad for gaming enthusiasts.",
+            "Super Hotspot QoS: A new gaming traffic priority queue for Wi-Fi hotspot-connected clients."
           ]
         }
       ]
     },
     "hyperEngine5": {
-      "title": "Automotive HyperEngine 5.0",
-      "lead": "Proven graphics and compute IP for demanding in-vehicle experiences.",
-      "blocks": [
+      "title": "HyperEngine 5.0",
+      "lead": "Whole smartphone enhancements that give gamers intelligent performance and power-efficiency boosts, putting them a click ahead of competitors.",
+      "banner": "/img/tech_banner5.webp",
+      "introHeading": "MjySolution HyperEngine",
+      "introBody": [
+        "MjySolution HyperEngine enhances every aspect of smartphone gaming because every millisecond matters. In its 5th generation, gamers benefit from low-latency 5G and Wi-Fi connections with intelligent multi-network balancing, fine-tuned resource management that boosts and sustains FPS while maximizing battery life, and new AI-based imaging enhancements that leverage MjySolution’s powerful NPU.",
+        "Smartphones can now offer hardware and software tuning parameters, giving users the freedom to choose the level of gaming performance and power savings through tools such as Frame Rate Smoother, Smart Resource Optimization, AI-VRS, MjySolution Intelligent Display Sync 2.0, as well as more traditional image tuning options."
+      ],
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "HyperEngine 5.0 delivers a mature, field-proven balance of graphics performance and efficiency for automotive cockpit and cluster systems, with a development path that scales toward HyperEngine 6.0."
+          "heading": "Resource Management Engine",
+          "items": [
+            "AI-VRS (AI-based Variable Rate Shading) uses AI processor assistance to perform Dynamic Region of Interest Rendering. This technology analyzes and identifies focal areas of in-game details or motion, then selectively reduces render quality in non-focal areas, improving power efficiency by up to 10%.",
+            "Smart Resource Optimization for CPU and GPU threads enhances the potential for multi-core computing, increasing power efficiency by an average of 8%.",
+            "Frame Rate Smoother ensures a smoother in-game experience by avoiding FPS dips, stuttering, and jitter. By managing the SoC to maintain a target FPS, gameplay remains fast, responsive, and smooth, while the smartphone benefits from staying notably cooler, and gameplay sessions last even longer."
           ]
         },
         {
-          "heading": "Highlights",
-          "bullets": [
-            "Reliable graphics for cockpit and instrument cluster",
-            "Efficient compute within automotive constraints",
-            "A stable base for long-lifecycle vehicle programs"
+          "heading": "Picture Quality Engine",
+          "items": [
+            "The world’s first Hybrid AI-GPU Super Resolution technology for gaming on Android. By combining the capabilities of the GPU and NPU, the AI processors intelligently upscale resolution and enhance image quality, freeing GPU resources for improved performance or power savings.",
+            "The MjySolution Ray Tracing SDK for Android game developers is now available. It provides access to the first AI-based denoiser for ray-traced lighting, improving the final rendered image. As the first Vulkan-based SDK available, developers can easily leverage AI-GPU technology to eliminate any specular irregularities produced by their ray tracing algorithms."
+          ]
+        },
+        {
+          "heading": "Network Engine",
+          "items": [
+            "By connecting a smartphone with a MjySolution Wi-Fi Fast Path-enabled chipset, such as the Dimensity 9000, to home routers powered by MjySolution Filogic 830 Wi-Fi 6/6E platforms, gaming-related Wi-Fi streams can be prioritized, resulting in up to 3x lower latency (up to 44% reduction), even in heavily congested networking environments.",
+            "Smart Wi-Fi Antenna 2.0 dynamically detects signal quality and adjusts antenna usage to optimize the signal, enhancing the Wi-Fi connection when the smartphone is used in a gaming (horizontal) orientation.",
+            "Wi-Fi/Bluetooth Hybrid Coexistence 2.0 maximizes the use of multiple Wi-Fi antennas by intelligently integrating Bluetooth signals, ensuring that Wi-Fi performance is maintained even when Bluetooth headsets and peripherals are connected simultaneously. Wi-Fi latency is reduced by up to 68% compared to non-hybrid designs while using Bluetooth headsets for in-game voice chat, making phone calls, streaming game audio, or playing with wireless gamepads.",
+            "5G Modem Express allows users to add their favorite apps and games to a whitelist, prioritizing these network connections and data packets."
+          ]
+        },
+        {
+          "heading": "Rapid Response Engine",
+          "items": [
+            "MjySolution Intelligent Display Sync 2.0 is dynamic technology that intelligently adjusts the display refresh rate according to the detected game frame rate, ensuring smooth viewing experiences during intense action or when the most responsive scenarios are needed, rather than during cut-scenes, loadout selection, or map changes.",
+            "Gamers will benefit from the most immediate GPU-to-display pipeline ever, giving them an edge in competition where millisecond reaction times make a difference. In situations where the GPU cannot generate FPS to match the maximum display refresh rate, MjySolution Intelligent Display Sync 2.0 will adjust the refresh rate in real-time to align with GPU performance, while also managing the GPU-to-display pipeline to virtually eliminate inter-frame latency."
+          ]
+        },
+        {
+          "heading": "Bluetooth LE Audio & Dual-Link True Wireless Stereo",
+          "items": [
+            "Bluetooth 5.3 with LE Isochronous Channels, utilizing the latest LC3 encoding, provides users with Bluetooth LE Audio featuring Dual-Link True Wireless Stereo Audio. The combination of MjySolution’s technology and LC3 encoding enables twice as much bandwidth for improved sound quality in gaming, voice calls, video and music streaming, and more compared to older mSBC encoding, while also reducing latency by up to 32%."
           ]
         }
       ]
     },
     "hyperEngine3": {
-      "title": "Automotive HyperEngine 3.0",
-      "lead": "A dependable foundation for cost- and power-sensitive automotive graphics.",
-      "blocks": [
+      "title": "HyperEngine 3.0",
+      "lead": "Gaming technologies featured on MjySolution Dimensity 5G mobile platforms",
+      "banner": "/img/tech_banner7.webp",
+      "introHeading": "Every millisecond matters",
+      "introBody": [
+        "MjySolution HyperEngine boosts every aspect of smartphone gaming.",
+        "MjySolution HyperEngine 3.0 is ready for the 5G era, creating reliable, low-latency 5G and Wi-Fi 6 connections with intelligent multi-network management. It features optimized resource management to provide consistently high FPS while maximizing battery life, and it offers new tools for developers to enhance in-game image quality."
+      ],
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "HyperEngine 3.0 remains a dependable choice for automotive systems where efficiency, reliability, and a proven track record are paramount. It provides a well-understood platform for programs that prioritize stability and longevity."
+          "heading": "Networking Engine 3.0",
+          "items": [
+            "5G Call & Data Concurrency 3.0: Game on SIM 1 while receiving calls on SIM 2, as data concurrency allows the user to keep a 5G data connection open and uninterrupted for their game, while simultaneously accepting a call on the second SIM (WFC on SIM2; 5G SA data + VoLTE call on SIM2).",
+            "5G Tethering: MjySolution Dimensity chips with HyperEngine 3.0 can offer 5G tethering to other devices without impacting their own gaming performance. When the 5G modem and Wi-Fi are integrated into a single chip it allows direct collaboration, resulting in up to 33% power savings compared to alternative multi-chip platforms.",
+            "5G HSR mode for gaming: With HSR (“high speed rail”) mode the smartphone will actively search and connect to the lowest latency available cell tower to minimize online ping. This is particularly advantageous when travelling fast, as the relative distance – and thus latency – to each tower changes rapidly."
           ]
         },
         {
-          "heading": "Highlights",
-          "bullets": [
-            "Efficient graphics for entry and mid-tier automotive systems",
-            "A mature, well-supported IP platform",
-            "Long-term availability for extended vehicle lifecycles"
+          "heading": "Resource Management Engine 3.0",
+          "items": [
+            "High FPS Power Saving: By combining hardware and software enhancements, the real-time power consumption of high FPS scenes in games can be reduced, extending battery life without sacrificing the user experience.",
+            "Wi-Fi 6 Smart Power Saving: With intelligent monitoring of real-time Wi-Fi use, HyperEngine 3.0 detects opportunities to enable a power-saving mode, extending battery life.",
+            "Smart Charging: MjySolution is an industry pioneer of ‘big data’ analysis for smartphone battery use, precisely predicting long-term battery health and extending the effective battery life of the device. By intelligently managing charging speed based on temperature and battery performance, it can extend battery performance and reduce internal smartphone temperatures to allow more thermal headroom for the Dimensity chip."
+          ]
+        },
+        {
+          "heading": "Rapid Response Engine 3.0",
+          "items": [
+            "Bluetooth 5.2 + LC3 Audio Encoding: MjySolution is one of the first licensees of the LC3 audio encoding from Fraunhofer IIS. LC3 audio encoding can compress more quality in less bitrate, enabling more efficient, high-definition audio streaming to true wireless stereo (TWS) headphones.",
+            "Multi-Touch Boost: Multiple interactions on a touchscreen can cause a drop in the effective polling rate, affecting response times. Multi-Touch Boost increases the effective touchscreen polling rate with nine simultaneous finger touches by up to 14% over competing solutions.",
+            "Ultra-low latency, Dual-Link True Wireless Stereo Audio: MjySolution’s Bluetooth LE Audio ready products enable Dual-Link True Wireless Stereo Audio streams. This connects to both left and right wireless earpieces simultaneously, reducing wireless audio latency by up to 20%."
+          ]
+        },
+        {
+          "heading": "PQ Engine 3.0",
+          "items": [
+            "Raytracing in Mobile Games and AR: Raytracing enables the most realistic, real-time lighting effects. HyperEngine 3.0 supports ray tracing for mobile game developers to enhance their in-game environments."
           ]
         }
       ]
     },
     "imagiaCameras": {
-      "title": "Imagia for Cameras",
-      "lead": "Imaging pipelines that turn raw sensor data into exceptional images.",
-      "blocks": [
+      "title": "Imagiq for Cameras",
+      "lead": "Transforms your experience behind the camera",
+      "banner": "/img/tech_banner9.webp",
+      "introHeading": "Native ISP support for RGBW sensors",
+      "introBody": [
+        "New RGBW sensors provide up to 30% improvement in light sensitivity versus Bayer sensors, enabling more accurate HDR captures with greater detail and texture definition, and better low-light performance than ever before.",
+        "The MjySolution Dimensity 9200 provides the world’s first ISP-native support for RGBW sensors (no conversion between RGBW and Bayer), affording up to 34% better power efficiency than competing solutions that engage with the sensor indirectly."
+      ],
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "Imagia for Cameras is our image signal processing technology for single-camera systems. It transforms raw sensor input into clean, detailed, true-to-life images across challenging lighting conditions.",
-            "Tuned for real-world scenes, Imagia balances noise, dynamic range, and color fidelity for consistent results."
+          "heading": "AI-HDR",
+          "items": [
+            "Our HDR-ISP designs work best in partnership with the in-chip AI processors to create effective AI-HDR results. The 5th and 6th generations of MjySolution APU is designed expressly for AI multimedia to enhance HDR capture with a range of post-processing optimisations, providing the most stunning photography and videography results.",
+            "Imagiq AI-Camera also provides never-before possible features that range from visual perception (abstraction) to image construction, down to pixel-level enhancements."
           ]
         },
         {
-          "heading": "Capabilities",
-          "bullets": [
-            "High-quality noise reduction and detail preservation",
-            "Wide dynamic range handling for difficult lighting",
-            "Accurate, consistent color reproduction"
+          "heading": "AI-Noise Reduction in low-light captures",
+          "items": [
+            "Imagiq AI Noise Reduction (AI-NR) technique accurately mitigates ISO noise to provide consistently better results that retain the fine details, particularly in low-light environments. Smartphone brands can now mix advanced AI-NR + AI-HDR on a capture together, while the latest flagship Dimensity 9200 can also now perform AI-NR on RAW sensor data."
+          ]
+        },
+        {
+          "heading": "AI-Noise Reduction in 4K HDR video",
+          "items": [
+            "Users can now readily embrace popular 4K HDR video capture in low-light situations thanks to AI-NR that’s now faster and more accurate than ever before, all without the smartphone slowing on extended use or eating into battery life."
+          ]
+        },
+        {
+          "heading": "AI-Auto White Balance with high contrast compensation",
+          "items": [
+            "Zero lag AI-Shutter – auto-detection of scene motion and capture speed and exposure adjustment to ensure the shot happens immediately and without blur.",
+            "AI-Auto Exposure",
+            "AI-Auto Focus"
+          ]
+        },
+        {
+          "heading": "AI Capture: Motion Unblur",
+          "items": [
+            "Our unique APU-ISP technologies can recognize the movement of the subject in shot and automatically determine the best settings in real-time. The chip will capture multiple simultaneous frames at different exposures, allowing Imagiq to ensure any fast action is a sharp and clear snapshot of the exact moment."
           ]
         }
       ]
     },
     "imagiaMultiCamera": {
-      "title": "Imagia Multi-Camera",
-      "lead": "Coordinated imaging across multiple sensors for a seamless field of view.",
-      "blocks": [
+      "title": "Imagiq Multi-Camera",
+      "lead": "Transforms your experience behind the camera",
+      "banner": "/img/tech_banner11.webp",
+      "introHeading": "MjySolution Imagiq",
+      "introBody": [
+        "Our chips enable brands to design smartphones with many cameras, unleashing your creativity in any situation. Whether you’re capturing selfie with Bokeh, snapping something far, super-close or a family group shot together, our advanced image processing automates excellence. Partners can customize their cameras, photography and video processing using MjySolution Imagiq to offer differentiated features and services."
+      ],
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "Imagia Multi-Camera extends our imaging pipeline to systems with several sensors, synchronizing exposure, color, and geometry so that multiple views combine into one coherent image.",
-            "It is built for surround-view, multi-lens, and computational imaging applications where consistency across sensors is essential."
+          "heading": "A Wide Variety of Sensor & Lens Choices",
+          "items": [
+            "MjySolution Imagiq supports a wide variety of sensor types and lenses, enabling brands an unlimited scope to build innovative multi-camera smartphones.",
+            "This includes sensors with extreme resolutions, sensors used exclusively for popular functions like bokeh capture, mono sensors for enhanced light sensitivity or specialist sensors for unique applications. Accompanying lenses can accommodate a multitude of capture styles including zoom, wide, macro, or just everyday photography."
           ]
         },
         {
-          "heading": "Capabilities",
-          "bullets": [
-            "Cross-sensor exposure and color synchronization",
-            "Geometric alignment for seamless stitching",
-            "Consistent quality across a multi-camera array"
+          "heading": "Zero-latency, Hardware Depth Engine",
+          "items": [
+            "Shallow Depth of Field (DoF), or ‘bokeh’, is a popular technique that draws focus onto a single object within a frame, while softening the surrounding area.",
+            "Using the assistive, high performance hardware depth engine when capturing, users view live-previews of the bokeh effect, in real-time and with incredibly high quality before capturing the moment. By using dedicated hardware this typically compute-intensive task is now extremely power efficient and acts without latency."
           ]
         }
       ]
     },
     "imagiaVideo": {
-      "title": "Imagia for Recording & Streaming Video",
-      "lead": "Real-time video imaging engineered for recording and low-latency streaming.",
-      "blocks": [
+      "title": "Imagiq for Recording & Streaming Video",
+      "lead": "Transforms your experience behind the camera",
+      "banner": "/img/tech_banner13.webp",
+      "introHeading": "MjySolution Imagiq",
+      "introBody": [
+        "The smartphone has become the default camera for almost everyone. It has to be highly responsive, while also working seamlessly and reliably on any moment’s whim, whether it’s capturing a moment, recording a clip to share with friends and family, or streaming directly to fans. MjySolution Imagiq works behind the scenes to always give the result you expect, wherever and whenever you’re behind the camera, day or night."
+      ],
+      "enginesTitle": "Photo & Video Enhancements",
+      "engines": [
         {
-          "heading": "Overview",
-          "body": [
-            "Imagia for Recording & Streaming Video applies our imaging technology to motion, delivering clean, stable, high-quality video for both capture and real-time streaming.",
-            "It is designed to hold quality under motion and changing light while meeting the latency demands of live delivery."
+          "heading": "Diverse Camera Sensor & Lens Support",
+          "items": [
+            "MjySolution Imagiq supports a wide variety of sensor types and lenses, enabling brands an unlimited scope to build innovative multi-camera smartphones.",
+            "This includes sensors with extreme resolutions, sensors used exclusively for popular functions like bokeh capture, mono sensors for enhanced light sensitivity or specialist sensors for unique applications. Accompanying lenses can accommodate a multitude of capture styles including zoom, wide, macro, or just everyday photography."
           ]
         },
         {
-          "heading": "Capabilities",
-          "bullets": [
-            "Temporal noise reduction and stabilization for smooth motion",
-            "Consistent quality across changing lighting",
-            "Low-latency processing for live streaming"
+          "heading": "Native support for RGBW sensors",
+          "items": [
+            "MjySolution Dimensity provides ISP-native support for RGBW sensors, affording up to 34% better power efficiency than converting between RGBW and Bayer. RGBW sensors can provide more precise light sensitivity, enabling better HDR captures and low-light performance, with greater detail and texture definition."
+          ]
+        },
+        {
+          "heading": "End-to-End HDR",
+          "items": [
+            "MjySolution has developed industry-leading multicore, HDR-ISP designs that provide extremely high performance with exceptional power efficiency. Our flagship 18-bit HDR-ISP fusion goes beyond even (14-bit) high-end DSLR cameras, capturing more of the scene’s luminosity detail, which is then passed through any post-processing to the end capture, ready for even next-generation HDR-capable displays and TVs."
+          ]
+        },
+        {
+          "heading": "Multi-Frame 4K HDR Video",
+          "items": [
+            "MjySolution Imagiq is first to market offering multi-frame 4K HDR video. It captures frames at different exposures and intelligently fuses them into a single video stream, all in real-time. The incredible results allow users to accurately and effortlessly capture an event’s full spectacle even in environments with extremes of bright or darkness."
+          ]
+        },
+        {
+          "heading": "Simultaneous 3X Camera HDR Videography",
+          "items": [
+            "Using HDR-ISP’s that capture up to 18-bits of detail, which produce up to 9Gbps data, our flagship-grade Imagiq ISPs can enable up to three cameras simultaneously recording HDR video at once. This gives users new cinematic and streaming experiences by capturing tele, main and wide views from the same perspective, or front and rear cameras simultaneously."
+          ]
+        },
+        {
+          "heading": "Video Bokeh with Real-time Live View & Recording",
+          "items": [
+            "MjySolution’s range of flagship-class, HDR-native ISPs support multiple, high resolution cameras at 30fps. Using the assistive, high performance hardware depth engine and AI processing enables users to record and view bokeh (soft background segmentation) in video, in real-time and with incredibly high quality."
+          ]
+        },
+        {
+          "heading": "‘Action Camera’-grade Electronic Image Stabilization",
+          "items": [
+            "Imagiq Electronic Image Stabilization (EIS) provides additional stabilization for ‘action camera’-grade results, so you can even record up to 8K video even while on the move. Low-power with high-quality, this advanced technology results in smoother videos you’ll want to share."
+          ]
+        },
+        {
+          "heading": "Multi-Scale Noise Reduction",
+          "items": [
+            "Imagiq’s Multi-Scale Noise Reduction improves the quality of video previews and recordings by monitoring and compensating for erroneous pixels in real-time, resulting in a noticeably clearer image."
+          ]
+        },
+        {
+          "heading": "Lossless Zoom",
+          "items": [
+            "Applying 4-cell remosaic to high-resolution sensors to provide up to 10X lossless zoom, giving smartphones an extra zoom camera without needing the hardware space, power and cost commitment. Used in conjunction with video EIS and the in-line warping engine, it provides stable video recording even when the smartphone is handheld."
+          ]
+        },
+        {
+          "heading": "Zero-latency Hardware Depth Engine",
+          "items": [
+            "Shallow Depth of Field (DoF), or ‘bokeh’, is a popular technique that draws focus onto a single object within a frame, while softening the surrounding area.",
+            "Using the assistive, high performance hardware depth engine when capturing, users view live-previews of the bokeh effect, in real-time and with incredibly high quality before capturing the moment. By using dedicated hardware this typically compute-intensive task is now extremely power efficient and acts without latency."
+          ]
+        },
+        {
+          "heading": "Zero-latency Warping Engine for Video",
+          "items": [
+            "Imagiq’s zero-latency Warping Engine provides automatic, accurate, and reliable corrections for lens distortion and other image transformations when recording video. Using dedicated hardware, this typically compute-intensive task is now extremely power efficient."
           ]
         }
       ]
     },
     "corePilot": {
-      "title": "MjySolution CorePilot",
-      "lead": "An integrated platform that shortens the path from silicon to deployed product.",
-      "blocks": [
+      "title": "CorePilot",
+      "lead": "Ensuring incredible performance with exceptional power-efficiency",
+      "banner": "/img/tech_banner15.webp",
+      "sections": [
         {
-          "heading": "Overview",
+          "heading": "Improving the User Experience with CorePilot",
+          "img": "/img/tech_pic4.webp",
+          "imageSide": "right",
           "body": [
-            "CorePilot brings together the tools, software, and reference designs our customers need to move quickly from evaluation to production. It reduces integration risk and accelerates time to deployment across the MJY product family.",
-            "By unifying the development experience, CorePilot lets engineering teams focus on their product rather than the plumbing beneath it."
+            "CorePilot not only enhances smartphone performance but also aims to deliver the best user experience every time. It’s a suite of advanced monitoring, task scheduling, and performance optimization technologies designed for MjySolution Helio processors.",
+            "CorePilot optimizes everything from casual social media browsing to intense mobile gaming. CorePilot 4.0 efficiently manages all the powerful hardware packed into our MjySolution Helio 4G SoCs."
           ]
         },
         {
-          "heading": "What it provides",
-          "bullets": [
-            "A consistent software and tooling experience across products",
-            "Reference designs and integration guidance",
-            "A faster, lower-risk path from silicon to deployment"
+          "heading": "Centralized, Intelligent Task Scheduler",
+          "img": "",
+          "imageSide": "",
+          "body": [
+            "By working closely with Thermal Management and User Experience (UX) Monitoring, CorePilot optimizes battery power consumption while maintaining sustainable performance to deliver a consistent user experience.",
+            "Based on input from these control mechanisms, the appropriate CPU/GPU cores, clusters, and frequencies/voltages are selected to match the current application load. This ensures a consistent user experience while maximizing battery life."
+          ]
+        },
+        {
+          "heading": "CorePilot 4.0",
+          "img": "",
+          "imageSide": "",
+          "body": [
+            "How people use their smartphones has evolved, and mobile devices increasingly do more in the background, requiring a wide range of computing performance. Modern computing frameworks must be nimble – capable of handling this range of tasks with an appropriate mix of computing strength and battery life.",
+            "CorePilot 4.0 provides a centralized, intelligent task scheduling solution that can highly optimize the use of the SoC compute resource. For example, it dispatches tasks to suitable clusters/cores with the appropriate frequency and voltage, to minimize power use while still ensuring the expected user experience is met."
           ]
         }
       ]
     },
     "whitePapers": {
       "title": "White Papers",
-      "lead": "Technical perspectives on AI acceleration, high-performance computing, and semiconductor design.",
-      "blocks": [
+      "lead": "Reports and business summaries covering our projects and the markets we operate in.",
+      "banner": "/img/tech_banner16.webp",
+      "downloadLabel": "Download White Paper",
+      "papers": [
         {
-          "heading": "Technical library",
-          "body": [
-            "Our white papers share the engineering thinking behind our products — architecture, methodology, and the trade-offs that shape reliable silicon. They are written for architects, engineers, and technical decision-makers."
-          ],
-          "bullets": [
-            "Architecting accelerators for generative AI workloads",
-            "Efficiency and reliability in automotive graphics IP",
-            "Imaging pipelines for multi-camera and streaming systems"
-          ]
-        },
-        {
-          "heading": "Request access",
-          "body": [
-            "Selected white papers are available to partners and evaluating customers on request. Contact our team to receive the documents relevant to your program."
+          "title": "NEXASIA Data Center — Gijang, Busan",
+          "date": "November 25, 2025",
+          "url": "https://drive.google.com/file/d/1E3rC5JdlUKu4Nukp3H86GTgvBOo6zc5A/view?usp=sharing",
+          "summary": "A summary business plan for NEXASIA, a shovel-ready 200MW hyperscale data center site in Gijang, Busan. It walks through the site, a phased development approach, and the market backdrop driving data center demand in Korea.",
+          "highlights": [
+            "Shovel-ready 200MW site with a secured power supply agreement — the first single-lot 200MW in Korea",
+            "Data center zoning and industrial-complex occupancy completed, with data center use codes included",
+            "Phased development across three buildings of 60, 60 and 80 MW",
+            "About 21,000-pyeong site in Gijang, Busan, with strong highway and rail access and low complaint risk",
+            "Busan as a gateway to Korea, where more than 95% of the nation's submarine cables land nearby",
+            "Upgraded Seoul–Busan backbone network (800Gbps / 1.2Tbps) improving latency for the region"
           ]
         }
       ]
     },
     "about": {
       "title": "About MJYSOLUTION",
-      "lead": "A fabless semiconductor design company creating new value for the industries of the future.",
+      "lead": "A fabless semiconductor design company focused on the technologies that shape what comes next.",
       "blocks": [
         {
           "heading": "Who we are",
           "body": [
-            "MJYSOLUTION is a fabless semiconductor design company committed to delivering innovative solutions for AI, high-performance computing (HPC), data centers, and advanced semiconductor applications. In a fast-moving global industry, we exist to turn our customers' innovation into working silicon.",
-            "We combine deep engineering heritage — spanning System-LSI, display, and communications semiconductors — with a focus on the technologies that will define the next decade."
+            "MJY Solution is a fabless semiconductor design company. We focus on designing the chips and solutions that today's most demanding computing workloads depend on — and on turning our customers' ideas into dependable results.",
+            "Working within a global technology ecosystem, we stay close to where the industry is heading so our partners can move forward with confidence."
           ]
         },
         {
-          "heading": "How we work",
+          "heading": "What we do",
           "body": [
-            "Working closely with global technology partners, we continuously strengthen our engineering capabilities and develop competitive semiconductor solutions. Through top talent and relentless research and development, we also contribute to the competitiveness of Korea's system semiconductor industry."
+            "Our work brings together design and solution development across a range of high-performance applications. Grounded in solid engineering and steady collaboration, we aim to build lasting value and long-term trust with the customers and partners we work with."
           ],
           "bullets": [
-            "Fabless design across AI, HPC, datacenter, and embedded systems",
-            "Close collaboration with the global semiconductor ecosystem",
-            "A team drawn from Korea's leading semiconductor companies"
+            "Fabless design for high-performance and AI-driven computing",
+            "A partner within the global semiconductor ecosystem",
+            "Engineering and R&D at the heart of what we do"
           ]
         }
-      ]
+      ],
+      "banner": "/img/company-inner.png"
     },
     "ceoMessage": {
       "title": "CEO Message",
@@ -532,14 +843,27 @@
         "cso": {
           "name": "Lee Jae-hyun",
           "title": "Chief Strategy Officer",
-          "field": "Corporate Strategy & Partnerships",
           "groups": [
             {
-              "label": "Focus",
+              "label": "Career & Projects",
               "items": [
-                "Corporate strategy and long-term business planning",
-                "Global partnerships across the semiconductor value chain",
-                "Market development for AI accelerators and datacenter solutions"
+                "CEO, Monoverse",
+                "CEO, R2ON",
+                "18+ years of service and business experience",
+                "Researcher, AhnLab Research Institute",
+                "Development Team Lead, DIG Communications",
+                "CEO, SuperBee",
+                "Led MMORPG game development",
+                "Led fashion social service (Today Cody)",
+                "Patent holder, online number-issuing system",
+                "Developed a BLE sensor-based advertising system",
+                "Developed cryptocurrency exchange and DeFi services"
+              ]
+            },
+            {
+              "label": "Education",
+              "items": [
+                "Bachelor's degree, Seoul National University of Science and Technology"
               ]
             }
           ]
@@ -640,19 +964,29 @@
         "Seoul Subway Line 7 — Hak-dong Station, a short walk away",
         "Seoul Subway Line 9 — Eonju Station nearby",
         "Ample parking available in the Masters 729 Building"
-      ]
+      ],
+      "building": "/img/office-building.jpg"
     },
     "contact": {
       "title": "Contact",
       "lead": "Tell us about your program — our team will get back to you.",
-      "formTitle": "Send us an inquiry",
       "directTitle": "Reach us directly",
       "emailLabel": "Email",
       "telLabel": "Telephone",
       "addressLabel": "Address",
       "address": "11F, Masters 729 Building, 729 Eonju-ro, Gangnam-gu, Seoul 06050, Republic of Korea",
       "hoursLabel": "Business hours",
-      "hours": "Monday–Friday, 09:00–18:00 (KST)"
+      "hours": "Monday–Friday, 09:00–18:00 (KST)",
+      "interestTitle": "Areas of interest",
+      "interestLead": "Let us know which of these your inquiry relates to:",
+      "interests": [
+        "Products (MJY1000 / MJY2000)",
+        "Datacenter",
+        "Technology & IP",
+        "Partnership",
+        "Other"
+      ],
+      "messageNote": "Email us at the address on the left with a short message about your program or requirement, and we’ll connect you with the right team."
     },
     "brandStory": {
       "title": "Brand Story",

@@ -10,6 +10,10 @@
 export type PageTemplate =
   | "content" // generic: hero + lead + blocks (+ optional specs/stats/gallery)
   | "product" // content + product hero image + spec table
+  | "datacenter" // Gijang datacenter — bespoke multi-section layout
+  | "generativeAI" // Generative AI — article layout with image sections + NPU tech
+  | "hyperEngine" // HyperEngine — hero + intro + accordion of engine features
+  | "whitePapers" // White Papers — hero + downloadable document list
   | "partners" // partner logo grid + descriptions
   | "office" // address + building photo + map
   | "contact" // contact details + inquiry form
@@ -32,84 +36,75 @@ export const PAGES: PageDef[] = [
     id: "mjy1000",
     template: "product",
     section: "products",
-    image: "/img/mjy1000.jpg",
+    image: "/img/mjy1000-tr2.png",
   },
   {
     path: "products/mjy2000",
     id: "mjy2000",
     template: "product",
     section: "products",
-    image: "/img/mjy2000.jpg",
+    image: "/img/mjy2000-tr2.png",
   },
   {
     path: "products/datacenter-gijang",
     id: "datacenterGijang",
-    template: "content",
+    template: "datacenter",
     section: "products",
-    image: "/img/datacenter.jpg",
   },
 
   // ---- Technology ----
   {
     path: "technology/generative-ai",
     id: "generativeAI",
-    template: "content",
+    template: "generativeAI",
     section: "technology",
-    image: "/img/hyperengine.jpg",
   },
   {
     path: "technology/hyperengine-6",
     id: "hyperEngine6",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/hyperengine.jpg",
   },
   {
     path: "technology/hyperengine-5",
     id: "hyperEngine5",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/hyperengine.jpg",
   },
   {
     path: "technology/hyperengine-3",
     id: "hyperEngine3",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/hyperengine.jpg",
   },
   {
     path: "technology/imagia-cameras",
     id: "imagiaCameras",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/datacenter.jpg",
   },
   {
     path: "technology/imagia-multicamera",
     id: "imagiaMultiCamera",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/datacenter.jpg",
   },
   {
     path: "technology/imagia-video",
     id: "imagiaVideo",
-    template: "content",
+    template: "hyperEngine",
     section: "technology",
-    image: "/img/datacenter.jpg",
   },
   {
     path: "technology/corepilot",
     id: "corePilot",
-    template: "content",
+    template: "generativeAI",
     section: "technology",
-    image: "/img/mjy1000.jpg",
   },
   {
     path: "technology/white-papers",
     id: "whitePapers",
-    template: "content",
+    template: "whitePapers",
     section: "technology",
   },
 
@@ -119,7 +114,6 @@ export const PAGES: PageDef[] = [
     id: "about",
     template: "content",
     section: "company",
-    image: "/img/datacenter.jpg",
   },
   {
     path: "company/ceo-message",
@@ -134,18 +128,6 @@ export const PAGES: PageDef[] = [
     section: "company",
   },
   {
-    path: "company/awards",
-    id: "awards",
-    template: "content",
-    section: "company",
-  },
-  {
-    path: "company/careers",
-    id: "careers",
-    template: "content",
-    section: "company",
-  },
-  {
     path: "company/office-location",
     id: "officeLocation",
     template: "office",
@@ -155,19 +137,6 @@ export const PAGES: PageDef[] = [
     path: "company/contact",
     id: "contact",
     template: "contact",
-    section: "company",
-  },
-  {
-    path: "company/brand-story",
-    id: "brandStory",
-    template: "content",
-    section: "company",
-    image: "/img/hyperengine.jpg",
-  },
-  {
-    path: "company/brand-assets",
-    id: "brandAssets",
-    template: "brandAssets",
     section: "company",
   },
   {

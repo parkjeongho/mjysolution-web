@@ -1,10 +1,11 @@
+import Image from "next/image";
 import { clsx } from "@/lib/clsx";
 import type { Partner } from "@/config/partners";
 
 /**
- * Text wordmark tile for a partner. Neutral by default; reveals the brand
- * accent on hover. Swap for an official logo image by dropping a file in
- * /public/partners and rendering <Image> here.
+ * Official partner logo, normalized to a consistent optical size via a dual
+ * height/width cap (logos have very different aspect ratios). Falls back to a
+ * branded text wordmark if no logo file is set.
  */
 export function PartnerWordmark({
   partner,
@@ -16,16 +17,17 @@ export function PartnerWordmark({
   return (
     <div
       className={clsx(
-        "group flex h-16 items-center justify-center rounded-xl border border-paper-200 bg-white px-6 transition-colors",
+        "flex h-16 items-center justify-center rounded-xl border border-paper-200 bg-white px-6",
         className,
       )}
     >
-      <span
-        className="text-xl font-extrabold tracking-tight text-muted transition-colors group-hover:[color:var(--brand)]"
-        style={{ ["--brand" as string]: partner.color }}
-      >
-        {partner.name}
-      </span>
+      <Image
+        src={partner.logo}
+        alt={partner.name}
+        width={partner.w}
+        height={partner.h}
+        className={`object-contain ${partner.cardClass}`}
+      />
     </div>
   );
 }
