@@ -1,0 +1,723 @@
+{
+  "nav": {
+    "products": "Products",
+    "technology": "Technology",
+    "company": "Company",
+    "contactCta": "Contact us",
+    "graphics": "Graphics Cards & GPUs",
+    "datacenter": "Datacenter",
+    "ai": "Artificial Intelligence",
+    "hyperEngine": "Automotive HyperEngine",
+    "smartMedia": "Smart Media",
+    "corePilot": "MjySolution CorePilot",
+    "whitePapers": "White Papers",
+    "overview": "Overview",
+    "connect": "Connect",
+    "brand": "Brand",
+    "partners": "Partners",
+    "mjy1000": "MJY1000",
+    "mjy2000": "MJY2000",
+    "gijangDatacenter": "Gijang Datacenter",
+    "generativeAI": "Generative AI",
+    "hyperEngine6": "HyperEngine 6.0",
+    "hyperEngine5": "HyperEngine 5.0",
+    "hyperEngine3": "HyperEngine 3.0",
+    "imagiaCameras": "Imagia for Cameras",
+    "imagiaMultiCamera": "Imagia Multi-Camera",
+    "imagiaVideo": "Imagia for Recording & Streaming Video",
+    "about": "About MjySolution",
+    "ceoMessage": "CEO Message",
+    "executiveProfile": "Executive Profile",
+    "awards": "Awards & Recognition",
+    "careers": "Careers",
+    "officeLocation": "Office Location",
+    "contact": "Contact",
+    "brandStory": "Brand Story",
+    "brandAssets": "Brand Assets",
+    "naver": "NAVER",
+    "kt": "KT",
+    "skt": "SK telecom"
+  },
+  "common": {
+    "ctaTitle": "Let's build what's next in silicon.",
+    "ctaText": "Talk to our engineering team about design collaboration, evaluation, and integration.",
+    "ctaButton": "Contact us"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "home": "Back to home"
+  },
+  "footer": {
+    "tagline": "A fabless semiconductor design partner for AI, high-performance computing, and datacenter infrastructure.",
+    "company": "Company",
+    "address": "Address",
+    "addressValue": "11F, Masters 729 Building, 729 Eonju-ro, Gangnam-gu, Seoul 06050, Republic of Korea",
+    "tel": "Tel",
+    "rights": "All rights reserved.",
+    "built": "Engineered in Korea for a global market."
+  },
+  "office": {
+    "mapTitle": "MJYSOLUTION head office location",
+    "mapLang": "en"
+  },
+  "contactForm": {
+    "company": "Company",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "interest": "Area of interest",
+    "interestProducts": "Products (MJY1000 / MJY2000)",
+    "interestDatacenter": "Datacenter",
+    "interestTechnology": "Technology & IP",
+    "interestPartnership": "Partnership",
+    "interestOther": "Other",
+    "message": "Message",
+    "submit": "Send inquiry",
+    "sent": "Opening your email client to send the inquiry…"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Fabless Semiconductor Design",
+      "title": "Silicon that carries your innovation",
+      "subtitle": "MJYSOLUTION designs AI accelerators, high-performance computing, and datacenter silicon — engineered with the reliability that global enterprises build on.",
+      "ctaPrimary": "Explore products",
+      "ctaSecondary": "Talk to our team"
+    },
+    "partners": {
+      "eyebrow": "Working with Korea's leading technology enterprises"
+    },
+    "intro": {
+      "eyebrow": "Who we are",
+      "title": "A semiconductor design partner, not just a supplier",
+      "body": "MJYSOLUTION is a fabless semiconductor design company delivering innovative solutions for AI, high-performance computing, data centers, and advanced applications. We work shoulder to shoulder with our customers — from architecture to integration — so every design ships with confidence."
+    },
+    "products": {
+      "eyebrow": "Products",
+      "title": "AI accelerators built for real workloads",
+      "all": "View all products",
+      "learn": "Learn more",
+      "items": [
+        {
+          "name": "MJY1000",
+          "tag": "Generative AI Accelerator",
+          "desc": "Balanced training and inference performance across cloud and edge, engineered for demanding generative AI workloads.",
+          "href": "/products/mjy1000",
+          "img": "/img/mjy1000.jpg"
+        },
+        {
+          "name": "MJY2000",
+          "tag": "Next-Generation Accelerator",
+          "desc": "Higher throughput and efficiency for large-model inference and scaled deployment in production environments.",
+          "href": "/products/mjy2000",
+          "img": "/img/mjy2000.jpg"
+        }
+      ]
+    },
+    "tech": {
+      "eyebrow": "Technology",
+      "title": "Engineering depth across the stack",
+      "subtitle": "From generative AI to automotive graphics and smart imaging, our IP is proven where performance and reliability matter most.",
+      "items": [
+        {
+          "title": "Generative AI",
+          "desc": "Accelerated training and inference architectures for modern foundation models."
+        },
+        {
+          "title": "Automotive HyperEngine",
+          "desc": "Graphics and compute IP engineered for the safety and longevity of automotive systems."
+        },
+        {
+          "title": "Smart Media",
+          "desc": "Imagia imaging pipelines for cameras, multi-camera systems, and streaming video."
+        },
+        {
+          "title": "CorePilot",
+          "desc": "An integrated platform that shortens the path from silicon to deployed product."
+        }
+      ]
+    },
+    "datacenter": {
+      "eyebrow": "Datacenter",
+      "title": "The future accelerates at Gijang Datacenter",
+      "body": "High-density computing, resilient infrastructure, and AI-ready scalability — a foundation built for the next generation of enterprise workloads.",
+      "cta": "Explore the datacenter"
+    },
+    "values": {
+      "eyebrow": "Our values",
+      "title": "Innovation. Trust. Challenge.",
+      "items": [
+        {
+          "title": "Innovation",
+          "desc": "We advance the state of the art in semiconductor design to unlock what customers imagine."
+        },
+        {
+          "title": "Trust",
+          "desc": "Reliability and integrity in every partnership — the foundation of a semiconductor business."
+        },
+        {
+          "title": "Challenge",
+          "desc": "We take on hard problems in AI and high-performance computing, and see them through."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Let's build what's next in silicon.",
+      "text": "Talk to our engineering team about design collaboration, evaluation, and integration.",
+      "button": "Contact us"
+    }
+  },
+  "pages": {
+    "mjy1000": {
+      "title": "MJY1000 — Generative AI Accelerator",
+      "lead": "Balanced performance for training and inference across cloud and edge, engineered for the demands of modern generative AI.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "MJY1000 is a generative AI accelerator designed to bring foundation-model performance within reach of enterprise deployments. It balances throughput, efficiency, and programmability so teams can move from prototype to production without re-architecting their stack.",
+            "Built by a fabless design team with deep System-LSI heritage, MJY1000 is engineered for the reliability and longevity that data-driven organizations depend on."
+          ]
+        },
+        {
+          "heading": "Where it fits",
+          "bullets": [
+            "Generative AI training and fine-tuning in the data center",
+            "Low-latency inference at the edge and in on-premise systems",
+            "Enterprise AI platforms that require predictable, sustained performance"
+          ]
+        }
+      ],
+      "specs": [
+        { "label": "Category", "value": "Generative AI accelerator" },
+        { "label": "Target workloads", "value": "Training, fine-tuning, and inference" },
+        { "label": "Precision support", "value": "Mixed-precision for modern AI models" },
+        { "label": "Deployment", "value": "Cloud, on-premise, and edge" },
+        { "label": "Availability", "value": "Contact us for evaluation and integration" }
+      ]
+    },
+    "mjy2000": {
+      "title": "MJY2000 — Next-Generation Accelerator",
+      "lead": "Higher throughput and efficiency for large-model inference and scaled production deployment.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "MJY2000 extends the MJY family with greater throughput and improved efficiency for large-model inference. It is designed for organizations scaling generative AI from pilot to fleet, where consistency and operational cost matter as much as peak performance.",
+            "The architecture prioritizes sustained performance under real production load, with a software path that carries workloads forward from the MJY1000."
+          ]
+        },
+        {
+          "heading": "Where it fits",
+          "bullets": [
+            "Large-model inference at production scale",
+            "Multi-tenant AI services requiring predictable throughput",
+            "Deployments where efficiency and reliability drive total cost of ownership"
+          ]
+        }
+      ],
+      "specs": [
+        { "label": "Category", "value": "Next-generation AI accelerator" },
+        { "label": "Target workloads", "value": "Large-model inference and scaled deployment" },
+        { "label": "Focus", "value": "Throughput, efficiency, and consistency" },
+        { "label": "Deployment", "value": "Cloud and on-premise datacenter" },
+        { "label": "Availability", "value": "Contact us for evaluation and integration" }
+      ]
+    },
+    "datacenterGijang": {
+      "title": "Gijang Datacenter",
+      "lead": "High-density computing, resilient infrastructure, and AI-ready scalability for the next generation of enterprise workloads.",
+      "blocks": [
+        {
+          "heading": "A foundation for AI",
+          "body": [
+            "The Gijang Datacenter is engineered as an AI factory — infrastructure designed from the ground up to train, serve, and scale demanding AI workloads. High-density racks, resilient power and cooling, and a network fabric built for accelerated computing come together in one facility."
+          ]
+        },
+        {
+          "heading": "Built to scale",
+          "bullets": [
+            "High-density compute optimized for AI acceleration",
+            "Resilient, redundant power and cooling design",
+            "A network fabric ready for large-scale training and inference"
+          ]
+        }
+      ]
+    },
+    "generativeAI": {
+      "title": "Generative AI",
+      "lead": "Accelerated architectures for training and inference of modern foundation models.",
+      "blocks": [
+        {
+          "heading": "Our approach",
+          "body": [
+            "Generative AI reshapes what software can do — and it places extraordinary demands on the silicon beneath it. Our generative AI technology is built to accelerate both training and inference, balancing raw performance with the efficiency and programmability that production teams need.",
+            "We co-design hardware and software so models run predictably at scale, from the data center to the edge."
+          ]
+        },
+        {
+          "heading": "Capabilities",
+          "bullets": [
+            "Accelerated training and fine-tuning for foundation models",
+            "Efficient, low-latency inference across deployment targets",
+            "A software path that carries workloads across the MJY product family"
+          ]
+        }
+      ]
+    },
+    "hyperEngine6": {
+      "title": "Automotive HyperEngine 6.0",
+      "lead": "The latest generation of graphics and compute IP engineered for automotive-grade safety and longevity.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "HyperEngine 6.0 is the newest generation of our automotive graphics and compute IP, advancing rendering performance and compute efficiency for next-generation cockpit, cluster, and ADAS visualization.",
+            "Every HyperEngine generation is engineered for the reliability, thermal envelope, and long lifecycle that automotive programs require."
+          ]
+        },
+        {
+          "heading": "Highlights",
+          "bullets": [
+            "Advanced graphics performance for digital cockpit and cluster",
+            "Compute efficiency tuned for automotive power and thermal budgets",
+            "Designed for functional-safety-oriented development"
+          ]
+        }
+      ]
+    },
+    "hyperEngine5": {
+      "title": "Automotive HyperEngine 5.0",
+      "lead": "Proven graphics and compute IP for demanding in-vehicle experiences.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "HyperEngine 5.0 delivers a mature, field-proven balance of graphics performance and efficiency for automotive cockpit and cluster systems, with a development path that scales toward HyperEngine 6.0."
+          ]
+        },
+        {
+          "heading": "Highlights",
+          "bullets": [
+            "Reliable graphics for cockpit and instrument cluster",
+            "Efficient compute within automotive constraints",
+            "A stable base for long-lifecycle vehicle programs"
+          ]
+        }
+      ]
+    },
+    "hyperEngine3": {
+      "title": "Automotive HyperEngine 3.0",
+      "lead": "A dependable foundation for cost- and power-sensitive automotive graphics.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "HyperEngine 3.0 remains a dependable choice for automotive systems where efficiency, reliability, and a proven track record are paramount. It provides a well-understood platform for programs that prioritize stability and longevity."
+          ]
+        },
+        {
+          "heading": "Highlights",
+          "bullets": [
+            "Efficient graphics for entry and mid-tier automotive systems",
+            "A mature, well-supported IP platform",
+            "Long-term availability for extended vehicle lifecycles"
+          ]
+        }
+      ]
+    },
+    "imagiaCameras": {
+      "title": "Imagia for Cameras",
+      "lead": "Imaging pipelines that turn raw sensor data into exceptional images.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "Imagia for Cameras is our image signal processing technology for single-camera systems. It transforms raw sensor input into clean, detailed, true-to-life images across challenging lighting conditions.",
+            "Tuned for real-world scenes, Imagia balances noise, dynamic range, and color fidelity for consistent results."
+          ]
+        },
+        {
+          "heading": "Capabilities",
+          "bullets": [
+            "High-quality noise reduction and detail preservation",
+            "Wide dynamic range handling for difficult lighting",
+            "Accurate, consistent color reproduction"
+          ]
+        }
+      ]
+    },
+    "imagiaMultiCamera": {
+      "title": "Imagia Multi-Camera",
+      "lead": "Coordinated imaging across multiple sensors for a seamless field of view.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "Imagia Multi-Camera extends our imaging pipeline to systems with several sensors, synchronizing exposure, color, and geometry so that multiple views combine into one coherent image.",
+            "It is built for surround-view, multi-lens, and computational imaging applications where consistency across sensors is essential."
+          ]
+        },
+        {
+          "heading": "Capabilities",
+          "bullets": [
+            "Cross-sensor exposure and color synchronization",
+            "Geometric alignment for seamless stitching",
+            "Consistent quality across a multi-camera array"
+          ]
+        }
+      ]
+    },
+    "imagiaVideo": {
+      "title": "Imagia for Recording & Streaming Video",
+      "lead": "Real-time video imaging engineered for recording and low-latency streaming.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "Imagia for Recording & Streaming Video applies our imaging technology to motion, delivering clean, stable, high-quality video for both capture and real-time streaming.",
+            "It is designed to hold quality under motion and changing light while meeting the latency demands of live delivery."
+          ]
+        },
+        {
+          "heading": "Capabilities",
+          "bullets": [
+            "Temporal noise reduction and stabilization for smooth motion",
+            "Consistent quality across changing lighting",
+            "Low-latency processing for live streaming"
+          ]
+        }
+      ]
+    },
+    "corePilot": {
+      "title": "MjySolution CorePilot",
+      "lead": "An integrated platform that shortens the path from silicon to deployed product.",
+      "blocks": [
+        {
+          "heading": "Overview",
+          "body": [
+            "CorePilot brings together the tools, software, and reference designs our customers need to move quickly from evaluation to production. It reduces integration risk and accelerates time to deployment across the MJY product family.",
+            "By unifying the development experience, CorePilot lets engineering teams focus on their product rather than the plumbing beneath it."
+          ]
+        },
+        {
+          "heading": "What it provides",
+          "bullets": [
+            "A consistent software and tooling experience across products",
+            "Reference designs and integration guidance",
+            "A faster, lower-risk path from silicon to deployment"
+          ]
+        }
+      ]
+    },
+    "whitePapers": {
+      "title": "White Papers",
+      "lead": "Technical perspectives on AI acceleration, high-performance computing, and semiconductor design.",
+      "blocks": [
+        {
+          "heading": "Technical library",
+          "body": [
+            "Our white papers share the engineering thinking behind our products — architecture, methodology, and the trade-offs that shape reliable silicon. They are written for architects, engineers, and technical decision-makers."
+          ],
+          "bullets": [
+            "Architecting accelerators for generative AI workloads",
+            "Efficiency and reliability in automotive graphics IP",
+            "Imaging pipelines for multi-camera and streaming systems"
+          ]
+        },
+        {
+          "heading": "Request access",
+          "body": [
+            "Selected white papers are available to partners and evaluating customers on request. Contact our team to receive the documents relevant to your program."
+          ]
+        }
+      ]
+    },
+    "about": {
+      "title": "About MJYSOLUTION",
+      "lead": "A fabless semiconductor design company creating new value for the industries of the future.",
+      "blocks": [
+        {
+          "heading": "Who we are",
+          "body": [
+            "MJYSOLUTION is a fabless semiconductor design company committed to delivering innovative solutions for AI, high-performance computing (HPC), data centers, and advanced semiconductor applications. In a fast-moving global industry, we exist to turn our customers' innovation into working silicon.",
+            "We combine deep engineering heritage — spanning System-LSI, display, and communications semiconductors — with a focus on the technologies that will define the next decade."
+          ]
+        },
+        {
+          "heading": "How we work",
+          "body": [
+            "Working closely with global technology partners, we continuously strengthen our engineering capabilities and develop competitive semiconductor solutions. Through top talent and relentless research and development, we also contribute to the competitiveness of Korea's system semiconductor industry."
+          ],
+          "bullets": [
+            "Fabless design across AI, HPC, datacenter, and embedded systems",
+            "Close collaboration with the global semiconductor ecosystem",
+            "A team drawn from Korea's leading semiconductor companies"
+          ]
+        }
+      ]
+    },
+    "ceoMessage": {
+      "title": "CEO Message",
+      "lead": "Guided by Innovation, Trust, and Challenge.",
+      "signName": "Lee Jeong-in",
+      "signTitle": "Chief Executive Officer, MJY Solution Co., Ltd.",
+      "blocks": [
+        {
+          "body": [
+            "Welcome to MJY Solution. Thank you for visiting our website.",
+            "MJY Solution is a fabless semiconductor design company committed to delivering innovative solutions for AI, high-performance computing (HPC), data centers, and advanced semiconductor applications.",
+            "Working closely with global technology partners, we continuously strengthen our engineering capabilities and develop competitive semiconductor solutions that create value for our customers.",
+            "Guided by our core values of Innovation, Trust, and Challenge, we strive to provide outstanding solutions, foster sustainable growth, and contribute to the future of the global semiconductor industry.",
+            "We sincerely appreciate your trust and support, and we look forward to growing together through technology and innovation. Thank you."
+          ]
+        }
+      ]
+    },
+    "executiveProfile": {
+      "title": "Executive Profile",
+      "lead": "Leadership drawn from Korea's foremost semiconductor, display, and technology enterprises.",
+      "people": {
+        "ceo": {
+          "name": "Lee Jeong-in",
+          "title": "Chief Executive Officer",
+          "groups": [
+            {
+              "label": "Experience",
+              "items": [
+                "Adjunct Professor, Smart Factory Convergence, Sungkyunkwan University Graduate School (current)",
+                "Former Adjunct & Industry-Academic Professor, Human ICT Convergence, SKKU Graduate School",
+                "Former CEO, KMC Co., Ltd. (KOSDAQ-listed — security & weather radar systems)",
+                "Former CEO, Etherpia Co., Ltd. (communication modules, embedded systems)",
+                "Former CEO, Signal Spectrum Co., Ltd. (Curitel feature-phone development)",
+                "Founding member & Manager, Gigalink Co., Ltd. (technical sales, xDSL terminals)",
+                "Daewoo Electronics ME Research Lab (Sound Field DSP development)"
+              ]
+            },
+            {
+              "label": "Education",
+              "items": [
+                "Ph.D. candidate, Electronic·Electrical·Computer Engineering, SKKU",
+                "M.S., Electrical & Electronic Engineering, SKKU",
+                "B.S., Electronic Engineering, SKKU"
+              ]
+            }
+          ]
+        },
+        "coo": {
+          "name": "Lee Tae-hyun",
+          "title": "Chief Operating Officer",
+          "groups": [
+            {
+              "label": "Experience",
+              "items": [
+                "Former CEO, Woomi Networks (navigation, dashcams, tablets)",
+                "Former CEO, 815 Life & Health (mattress, topper, sleep-tech)",
+                "Former Vice President, Initz Co., Ltd. (KOSDAQ-listed)",
+                "Supplied bedside tablet PCs to 30 tertiary hospitals (15,000 beds)",
+                "Developed and supplied SKT / KT exclusive folder phones",
+                "Developed and launched the 'Cast-it' mirroring terminal (patent registered)"
+              ]
+            },
+            {
+              "label": "Recognition & Education",
+              "items": [
+                "US$5 million Export Tower (2023)",
+                "US$10 million Export Tower (2024)",
+                "Hanyang Cyber University, AI Management Information Systems"
+              ]
+            }
+          ]
+        },
+        "cso": {
+          "name": "Lee Jae-hyun",
+          "title": "Chief Strategy Officer",
+          "field": "Corporate Strategy & Partnerships",
+          "groups": [
+            {
+              "label": "Focus",
+              "items": [
+                "Corporate strategy and long-term business planning",
+                "Global partnerships across the semiconductor value chain",
+                "Market development for AI accelerators and datacenter solutions"
+              ]
+            }
+          ]
+        },
+        "cto": {
+          "name": "An Chang-ho",
+          "title": "Chief Technical Officer",
+          "field": "Semiconductor Circuit Design",
+          "groups": [
+            {
+              "label": "Experience",
+              "items": [
+                "Principal Research Engineer, AD/Mobile Division, LG Display",
+                "Principal Research Engineer, DSD/SPG Division, Magnachip Semiconductor",
+                "Senior Research Engineer, System LSI Division, Samsung Electronics"
+              ]
+            },
+            {
+              "label": "Education",
+              "items": [
+                "Ph.D., Electronic·Electrical·Computer Engineering, SKKU",
+                "M.S., Electronic·Electrical·Computer Engineering, SKKU",
+                "B.S., Electronic Engineering, SKKU"
+              ]
+            },
+            {
+              "label": "Activities",
+              "items": [
+                "National R&D Evaluation Committee candidate pool (2022–present)",
+                "Gyeonggi-do Technology Doctor (2021–present)",
+                "IITP Evaluation Committee member (2021–present)",
+                "Member, Institute of Electronics Engineers of Korea"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "awards": {
+      "title": "Awards & Recognition",
+      "lead": "Credibility earned through engineering, certification, and partnership.",
+      "blocks": [
+        {
+          "heading": "Recognition",
+          "body": [
+            "Our standing is built on the depth of our engineering team and the trust of our partners. As our programs and certifications advance, we share the milestones that reflect our commitment to quality and reliability."
+          ],
+          "bullets": [
+            "Leadership recognized across Korea's semiconductor and technology sectors",
+            "Engineering team drawn from Samsung Electronics, Magnachip, and LG Display",
+            "Active participation in national R&D evaluation and technology programs"
+          ]
+        },
+        {
+          "heading": "More information",
+          "body": [
+            "A detailed record of certifications and recognitions is available to partners and customers on request."
+          ]
+        }
+      ]
+    },
+    "careers": {
+      "title": "Careers",
+      "lead": "Build the silicon behind the next generation of AI.",
+      "blocks": [
+        {
+          "heading": "Grow with us",
+          "body": [
+            "MJYSOLUTION brings together engineers who want to solve the hardest problems in AI acceleration, high-performance computing, and semiconductor design. We offer the ownership of a focused team and the ambition of a company building for the global market.",
+            "Guided by Innovation, Trust, and Challenge, we invest in our people and give them room to grow."
+          ]
+        },
+        {
+          "heading": "Where we hire",
+          "bullets": [
+            "Digital and analog semiconductor design",
+            "AI accelerator architecture and software",
+            "Imaging, graphics, and systems engineering",
+            "Business development and technical partnerships"
+          ]
+        },
+        {
+          "heading": "Get in touch",
+          "body": [
+            "We are always glad to hear from exceptional engineers. Reach out through our contact page to start a conversation."
+          ]
+        }
+      ]
+    },
+    "officeLocation": {
+      "title": "Office Location",
+      "lead": "Our head office in the heart of Gangnam, Seoul.",
+      "addressLabel": "Address",
+      "address": "11F, Masters 729 Building, 729 Eonju-ro, Gangnam-gu, Seoul 06050, Republic of Korea",
+      "telLabel": "Telephone",
+      "transitLabel": "Getting here",
+      "transit": [
+        "Seoul Subway Line 7 — Hak-dong Station, a short walk away",
+        "Seoul Subway Line 9 — Eonju Station nearby",
+        "Ample parking available in the Masters 729 Building"
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "lead": "Tell us about your program — our team will get back to you.",
+      "formTitle": "Send us an inquiry",
+      "directTitle": "Reach us directly",
+      "emailLabel": "Email",
+      "telLabel": "Telephone",
+      "addressLabel": "Address",
+      "address": "11F, Masters 729 Building, 729 Eonju-ro, Gangnam-gu, Seoul 06050, Republic of Korea",
+      "hoursLabel": "Business hours",
+      "hours": "Monday–Friday, 09:00–18:00 (KST)"
+    },
+    "brandStory": {
+      "title": "Brand Story",
+      "lead": "Precision, trust, and the pursuit of what's next — expressed in gold and black.",
+      "blocks": [
+        {
+          "heading": "Our identity",
+          "body": [
+            "The MJYSOLUTION brand is built on a simple promise: to carry our customers' innovation with silicon they can trust. Gold speaks to precision and value; black to the depth and rigor of engineering.",
+            "Together they express who we are — a semiconductor partner where craft and reliability meet ambition."
+          ]
+        },
+        {
+          "heading": "What we stand for",
+          "bullets": [
+            "Innovation — advancing the art of semiconductor design",
+            "Trust — reliability and integrity in every partnership",
+            "Challenge — taking on the hardest problems and seeing them through"
+          ]
+        }
+      ]
+    },
+    "brandAssets": {
+      "title": "Brand Assets",
+      "lead": "Logo, color, and usage guidelines for partners and media.",
+      "logoTitle": "Logo",
+      "logoNote": "Use the primary logo with clear space around it. On dark backgrounds, use the reversed (white) logo.",
+      "download": "Download logo",
+      "paletteTitle": "Color palette",
+      "usageTitle": "Usage guidelines",
+      "dosLabel": "Please do",
+      "dontsLabel": "Please don't",
+      "dos": [
+        "Maintain clear space around the logo",
+        "Use approved brand colors",
+        "Keep the logo legible at small sizes"
+      ],
+      "donts": [
+        "Stretch, rotate, or recolor the logo",
+        "Place the logo on low-contrast backgrounds",
+        "Recreate or modify the wordmark"
+      ]
+    },
+    "partners": {
+      "title": "Partners",
+      "lead": "Collaborating with Korea's leading technology enterprises to bring AI silicon to scale.",
+      "partners": {
+        "naver": {
+          "scope": "Cloud & AI infrastructure",
+          "blurb": "We collaborate in the domain of cloud and AI infrastructure, aligning semiconductor design with the demands of large-scale AI platforms and services."
+        },
+        "kt": {
+          "scope": "Network & datacenter",
+          "blurb": "Our collaboration spans network and datacenter technologies, connecting accelerated computing with carrier-grade infrastructure."
+        },
+        "skt": {
+          "scope": "AI & carrier solutions",
+          "blurb": "We work together across AI and carrier solutions, bringing high-performance silicon to next-generation connected services."
+        }
+      },
+      "cta": {
+        "title": "Interested in partnering with MJYSOLUTION?",
+        "text": "We collaborate across the semiconductor value chain. Let's explore what we can build together.",
+        "button": "Contact us"
+      }
+    }
+  }
+}

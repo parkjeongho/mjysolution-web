@@ -1,26 +1,91 @@
 @import "tailwindcss";
 
+/*
+  MJYSOLUTION design system — premium black + gold, built for a B2B
+  semiconductor-trading company. Trust, precision, restraint.
+*/
+@theme {
+  --color-ink: #0a0a0b; /* near-black base */
+  --color-ink-800: #121214;
+  --color-ink-700: #1a1a1e;
+  --color-ink-600: #26262c;
+  --color-line: #2c2c33;
+
+  --color-gold: #c9a24b; /* primary metallic gold */
+  --color-gold-soft: #e0c37e;
+  --color-gold-deep: #9c7a33;
+
+  --color-paper: #ffffff;
+  --color-paper-100: #f6f6f4;
+  --color-paper-200: #ecece8;
+
+  --color-muted: #6b6b74;
+  --color-muted-invert: #a7a7b0;
+
+  --font-sans: var(--font-inter), var(--font-noto-kr), system-ui, sans-serif;
+
+  --shadow-card: 0 1px 2px rgba(10, 10, 11, 0.04),
+    0 8px 30px rgba(10, 10, 11, 0.06);
+
+  --breakpoint-xs: 24rem;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Utility: subtle gold gradient text for accents */
+.text-gold-gradient {
+  background: linear-gradient(
+    100deg,
+    var(--color-gold-soft),
+    var(--color-gold) 55%,
+    var(--color-gold-deep)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Hairline gold rule used above section eyebrows */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--color-gold-deep);
+}
+.eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 1px;
+  background: currentColor;
+}
+
+/* Fade-up on scroll (progressive enhancement; visible without JS) */
+@media (prefers-reduced-motion: no-preference) {
+  .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+  }
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
 }
